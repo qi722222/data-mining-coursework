@@ -1,0 +1,7 @@
+source,listing_cluster,listings,accounts,top_10_share_of_cluster_pct,share_of_listing_weight_pct,share_of_account_weight_pct,median_minimum_nights
+hong-kong-2026-06-27-listings.csv.gz,1,2598,1177,22.093918,38.580339,68.775933,3.000000
+hong-kong-2026-06-27-listings.csv.gz,2,2198,171,79.435851,32.640333,8.045023,29.000000
+hong-kong-2026-06-27-listings.csv.gz,3,1938,429,22.187822,28.779329,23.179044,1.000000
+hong-kong-2026-09-20-listings.csv.gz,1,2516,1119,22.774245,38.040520,67.775031,3.000000
+hong-kong-2026-09-20-listings.csv.gz,2,2219,188,75.754845,33.550045,9.397773,29.000000
+hong-kong-2026-09-20-listings.csv.gz,3,1879,405,20.063864,28.409435,22.827196,1.000000

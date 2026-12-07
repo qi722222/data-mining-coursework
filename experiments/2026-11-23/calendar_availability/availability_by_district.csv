@@ -1,0 +1,153 @@
+sample,check_in,check_out,district,early_listings,late_listings,retained_listings,lost_eligible,unobserved_late,gained_eligible,unobserved_early,early_hosts,late_hosts,retained_hosts
+Exclude previous scrape,2026-10-01,2026-10-30,Hong Kong,1976,1320,1190,697,89,79,51,289,152,131
+Exclude previous scrape,2026-10-01,2026-10-30,Central & Western,285,226,200,64,21,12,14,30,21,16
+Exclude previous scrape,2026-10-01,2026-10-30,Eastern,75,66,61,9,5,3,2,19,11,8
+Exclude previous scrape,2026-10-01,2026-10-30,Islands,41,14,13,23,5,0,1,23,11,10
+Exclude previous scrape,2026-10-01,2026-10-30,Kowloon City,78,66,62,10,6,2,2,18,13,10
+Exclude previous scrape,2026-10-01,2026-10-30,Kwai Tsing,0,0,0,0,0,0,0,0,0,0
+Exclude previous scrape,2026-10-01,2026-10-30,Kwun Tong,5,0,0,5,0,0,0,3,0,0
+Exclude previous scrape,2026-10-01,2026-10-30,North,7,3,3,4,0,0,0,5,2,2
+Exclude previous scrape,2026-10-01,2026-10-30,Sai Kung,36,26,17,17,2,5,4,19,13,11
+Exclude previous scrape,2026-10-01,2026-10-30,Sha Tin,14,5,2,11,1,3,0,8,5,4
+Exclude previous scrape,2026-10-01,2026-10-30,Sham Shui Po,50,38,36,13,1,0,2,11,10,8
+Exclude previous scrape,2026-10-01,2026-10-30,Southern,86,85,85,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-01,2026-10-30,Tai Po,11,3,2,8,1,1,0,9,3,2
+Exclude previous scrape,2026-10-01,2026-10-30,Tsuen Wan,4,3,3,0,1,0,0,4,3,3
+Exclude previous scrape,2026-10-01,2026-10-30,Tuen Mun,7,6,6,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-01,2026-10-30,Wan Chai,487,363,337,137,13,8,18,54,30,24
+Exclude previous scrape,2026-10-01,2026-10-30,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Exclude previous scrape,2026-10-01,2026-10-30,Yau Tsim Mong,777,405,356,389,32,45,4,125,70,66
+Exclude previous scrape,2026-10-01,2026-10-30,Yuen Long,10,11,7,2,1,0,4,8,6,5
+Include previous scrape,2026-10-01,2026-10-30,Hong Kong,1978,1324,1192,714,72,82,50,290,153,132
+Include previous scrape,2026-10-01,2026-10-30,Central & Western,285,227,200,67,18,13,14,30,21,16
+Include previous scrape,2026-10-01,2026-10-30,Eastern,75,66,61,10,4,3,2,19,11,8
+Include previous scrape,2026-10-01,2026-10-30,Islands,41,14,13,23,5,0,1,23,11,10
+Include previous scrape,2026-10-01,2026-10-30,Kowloon City,78,66,62,11,5,2,2,18,13,10
+Include previous scrape,2026-10-01,2026-10-30,Kwai Tsing,0,0,0,0,0,0,0,0,0,0
+Include previous scrape,2026-10-01,2026-10-30,Kwun Tong,5,0,0,5,0,0,0,3,0,0
+Include previous scrape,2026-10-01,2026-10-30,North,7,3,3,4,0,0,0,5,2,2
+Include previous scrape,2026-10-01,2026-10-30,Sai Kung,36,26,17,17,2,5,4,19,13,11
+Include previous scrape,2026-10-01,2026-10-30,Sha Tin,15,5,2,12,1,3,0,8,5,4
+Include previous scrape,2026-10-01,2026-10-30,Sham Shui Po,50,38,36,14,0,0,2,11,10,8
+Include previous scrape,2026-10-01,2026-10-30,Southern,86,85,85,1,0,0,0,4,3,3
+Include previous scrape,2026-10-01,2026-10-30,Tai Po,11,3,2,9,0,1,0,9,3,2
+Include previous scrape,2026-10-01,2026-10-30,Tsuen Wan,4,3,3,1,0,0,0,4,3,3
+Include previous scrape,2026-10-01,2026-10-30,Tuen Mun,7,6,6,1,0,0,0,4,3,3
+Include previous scrape,2026-10-01,2026-10-30,Wan Chai,487,365,338,138,11,10,17,54,30,24
+Include previous scrape,2026-10-01,2026-10-30,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Include previous scrape,2026-10-01,2026-10-30,Yau Tsim Mong,778,406,357,396,25,45,4,126,71,67
+Include previous scrape,2026-10-01,2026-10-30,Yuen Long,10,11,7,2,1,0,4,8,6,5
+Exclude previous scrape,2026-10-08,2026-11-06,Hong Kong,2016,1572,1360,565,91,140,72,298,214,176
+Exclude previous scrape,2026-10-08,2026-11-06,Central & Western,285,242,211,53,21,14,17,30,29,22
+Exclude previous scrape,2026-10-08,2026-11-06,Eastern,75,71,65,5,5,3,3,19,15,11
+Exclude previous scrape,2026-10-08,2026-11-06,Islands,41,23,19,17,5,2,2,23,16,12
+Exclude previous scrape,2026-10-08,2026-11-06,Kowloon City,78,68,64,8,6,2,2,18,15,12
+Exclude previous scrape,2026-10-08,2026-11-06,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Exclude previous scrape,2026-10-08,2026-11-06,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Exclude previous scrape,2026-10-08,2026-11-06,North,8,3,3,5,0,0,0,6,2,2
+Exclude previous scrape,2026-10-08,2026-11-06,Sai Kung,41,34,22,17,2,6,6,23,14,13
+Exclude previous scrape,2026-10-08,2026-11-06,Sha Tin,14,10,6,7,1,3,1,8,8,6
+Exclude previous scrape,2026-10-08,2026-11-06,Sham Shui Po,50,48,40,9,1,6,2,11,12,10
+Exclude previous scrape,2026-10-08,2026-11-06,Southern,86,85,85,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-08,2026-11-06,Tai Po,11,5,4,6,1,1,0,9,5,4
+Exclude previous scrape,2026-10-08,2026-11-06,Tsuen Wan,4,4,3,0,1,1,0,4,4,3
+Exclude previous scrape,2026-10-08,2026-11-06,Tuen Mun,7,6,6,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-08,2026-11-06,Wan Chai,486,396,359,115,12,18,19,53,35,27
+Exclude previous scrape,2026-10-08,2026-11-06,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Exclude previous scrape,2026-10-08,2026-11-06,Yau Tsim Mong,812,562,465,312,35,82,15,130,103,91
+Exclude previous scrape,2026-10-08,2026-11-06,Yuen Long,10,13,8,1,1,0,5,8,8,6
+Include previous scrape,2026-10-08,2026-11-06,Hong Kong,2017,1576,1362,583,72,143,71,299,215,177
+Include previous scrape,2026-10-08,2026-11-06,Central & Western,285,243,211,56,18,15,17,30,29,22
+Include previous scrape,2026-10-08,2026-11-06,Eastern,75,71,65,6,4,3,3,19,15,11
+Include previous scrape,2026-10-08,2026-11-06,Islands,41,23,19,17,5,2,2,23,16,12
+Include previous scrape,2026-10-08,2026-11-06,Kowloon City,78,68,64,9,5,2,2,18,15,12
+Include previous scrape,2026-10-08,2026-11-06,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Include previous scrape,2026-10-08,2026-11-06,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Include previous scrape,2026-10-08,2026-11-06,North,8,3,3,5,0,0,0,6,2,2
+Include previous scrape,2026-10-08,2026-11-06,Sai Kung,41,34,22,17,2,6,6,23,14,13
+Include previous scrape,2026-10-08,2026-11-06,Sha Tin,14,10,6,7,1,3,1,8,8,6
+Include previous scrape,2026-10-08,2026-11-06,Sham Shui Po,50,48,40,10,0,6,2,11,12,10
+Include previous scrape,2026-10-08,2026-11-06,Southern,86,85,85,1,0,0,0,4,3,3
+Include previous scrape,2026-10-08,2026-11-06,Tai Po,11,5,4,7,0,1,0,9,5,4
+Include previous scrape,2026-10-08,2026-11-06,Tsuen Wan,4,4,3,1,0,1,0,4,4,3
+Include previous scrape,2026-10-08,2026-11-06,Tuen Mun,7,6,6,1,0,0,0,4,3,3
+Include previous scrape,2026-10-08,2026-11-06,Wan Chai,486,398,360,116,10,20,18,53,35,27
+Include previous scrape,2026-10-08,2026-11-06,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Include previous scrape,2026-10-08,2026-11-06,Yau Tsim Mong,813,563,466,321,26,82,15,131,104,92
+Include previous scrape,2026-10-08,2026-11-06,Yuen Long,10,13,8,1,1,0,5,8,8,6
+Exclude previous scrape,2026-10-15,2026-11-13,Hong Kong,2008,1593,1373,547,88,141,79,294,225,185
+Exclude previous scrape,2026-10-15,2026-11-13,Central & Western,284,241,211,52,21,13,17,30,29,22
+Exclude previous scrape,2026-10-15,2026-11-13,Eastern,75,70,64,6,5,3,3,19,15,11
+Exclude previous scrape,2026-10-15,2026-11-13,Islands,38,27,22,13,3,3,2,21,20,15
+Exclude previous scrape,2026-10-15,2026-11-13,Kowloon City,78,73,68,4,6,3,2,18,19,15
+Exclude previous scrape,2026-10-15,2026-11-13,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Exclude previous scrape,2026-10-15,2026-11-13,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Exclude previous scrape,2026-10-15,2026-11-13,North,7,5,4,3,0,1,0,5,3,3
+Exclude previous scrape,2026-10-15,2026-11-13,Sai Kung,43,36,25,15,3,5,6,24,15,14
+Exclude previous scrape,2026-10-15,2026-11-13,Sha Tin,14,10,6,7,1,3,1,8,8,6
+Exclude previous scrape,2026-10-15,2026-11-13,Sham Shui Po,50,47,40,9,1,5,2,11,12,10
+Exclude previous scrape,2026-10-15,2026-11-13,Southern,86,85,85,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-15,2026-11-13,Tai Po,11,6,4,6,1,2,0,9,6,5
+Exclude previous scrape,2026-10-15,2026-11-13,Tsuen Wan,4,4,3,0,1,1,0,4,4,3
+Exclude previous scrape,2026-10-15,2026-11-13,Tuen Mun,7,9,7,0,0,0,2,4,5,4
+Exclude previous scrape,2026-10-15,2026-11-13,Wan Chai,483,401,361,110,12,19,21,51,35,27
+Exclude previous scrape,2026-10-15,2026-11-13,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Exclude previous scrape,2026-10-15,2026-11-13,Yau Tsim Mong,810,563,464,313,33,81,18,130,101,89
+Exclude previous scrape,2026-10-15,2026-11-13,Yuen Long,10,14,9,0,1,0,5,8,9,7
+Include previous scrape,2026-10-15,2026-11-13,Hong Kong,2009,1597,1375,565,69,144,78,295,226,186
+Include previous scrape,2026-10-15,2026-11-13,Central & Western,284,242,211,55,18,14,17,30,29,22
+Include previous scrape,2026-10-15,2026-11-13,Eastern,75,70,64,7,4,3,3,19,15,11
+Include previous scrape,2026-10-15,2026-11-13,Islands,38,27,22,13,3,3,2,21,20,15
+Include previous scrape,2026-10-15,2026-11-13,Kowloon City,78,73,68,5,5,3,2,18,19,15
+Include previous scrape,2026-10-15,2026-11-13,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Include previous scrape,2026-10-15,2026-11-13,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Include previous scrape,2026-10-15,2026-11-13,North,7,5,4,3,0,1,0,5,3,3
+Include previous scrape,2026-10-15,2026-11-13,Sai Kung,43,36,25,16,2,5,6,24,15,14
+Include previous scrape,2026-10-15,2026-11-13,Sha Tin,14,10,6,7,1,3,1,8,8,6
+Include previous scrape,2026-10-15,2026-11-13,Sham Shui Po,50,47,40,10,0,5,2,11,12,10
+Include previous scrape,2026-10-15,2026-11-13,Southern,86,85,85,1,0,0,0,4,3,3
+Include previous scrape,2026-10-15,2026-11-13,Tai Po,11,6,4,7,0,2,0,9,6,5
+Include previous scrape,2026-10-15,2026-11-13,Tsuen Wan,4,4,3,1,0,1,0,4,4,3
+Include previous scrape,2026-10-15,2026-11-13,Tuen Mun,7,9,7,0,0,0,2,4,5,4
+Include previous scrape,2026-10-15,2026-11-13,Wan Chai,483,403,362,111,10,21,20,51,35,27
+Include previous scrape,2026-10-15,2026-11-13,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Include previous scrape,2026-10-15,2026-11-13,Yau Tsim Mong,811,564,465,321,25,81,18,131,102,90
+Include previous scrape,2026-10-15,2026-11-13,Yuen Long,10,14,9,0,1,0,5,8,9,7
+Exclude previous scrape,2026-10-22,2026-11-20,Hong Kong,2013,1631,1404,519,90,145,82,296,230,187
+Exclude previous scrape,2026-10-22,2026-11-20,Central & Western,285,249,217,47,21,14,18,31,31,23
+Exclude previous scrape,2026-10-22,2026-11-20,Eastern,76,71,64,7,5,3,4,20,15,11
+Exclude previous scrape,2026-10-22,2026-11-20,Islands,38,26,21,14,3,3,2,21,19,14
+Exclude previous scrape,2026-10-22,2026-11-20,Kowloon City,78,73,68,4,6,3,2,18,19,15
+Exclude previous scrape,2026-10-22,2026-11-20,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Exclude previous scrape,2026-10-22,2026-11-20,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Exclude previous scrape,2026-10-22,2026-11-20,North,7,4,3,4,0,1,0,5,2,2
+Exclude previous scrape,2026-10-22,2026-11-20,Sai Kung,45,37,25,17,3,5,7,24,15,14
+Exclude previous scrape,2026-10-22,2026-11-20,Sha Tin,13,10,5,7,1,3,2,8,7,5
+Exclude previous scrape,2026-10-22,2026-11-20,Sham Shui Po,51,48,40,9,2,6,2,12,12,10
+Exclude previous scrape,2026-10-22,2026-11-20,Southern,86,85,85,1,0,0,0,4,3,3
+Exclude previous scrape,2026-10-22,2026-11-20,Tai Po,10,7,5,4,1,2,0,8,6,5
+Exclude previous scrape,2026-10-22,2026-11-20,Tsuen Wan,4,4,3,0,1,1,0,4,4,3
+Exclude previous scrape,2026-10-22,2026-11-20,Tuen Mun,7,8,7,0,0,0,1,4,5,4
+Exclude previous scrape,2026-10-22,2026-11-20,Wan Chai,484,407,369,103,12,18,20,51,35,27
+Exclude previous scrape,2026-10-22,2026-11-20,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Exclude previous scrape,2026-10-22,2026-11-20,Yau Tsim Mong,811,586,483,294,34,84,19,130,105,91
+Exclude previous scrape,2026-10-22,2026-11-20,Yuen Long,10,14,9,0,1,0,5,8,9,7
+Include previous scrape,2026-10-22,2026-11-20,Hong Kong,2014,1635,1406,537,71,149,80,297,231,188
+Include previous scrape,2026-10-22,2026-11-20,Central & Western,285,250,217,50,18,15,18,31,31,23
+Include previous scrape,2026-10-22,2026-11-20,Eastern,76,71,64,8,4,3,4,20,15,11
+Include previous scrape,2026-10-22,2026-11-20,Islands,38,26,21,14,3,3,2,21,19,14
+Include previous scrape,2026-10-22,2026-11-20,Kowloon City,78,73,68,5,5,3,2,18,19,15
+Include previous scrape,2026-10-22,2026-11-20,Kwai Tsing,0,1,0,0,0,1,0,0,1,0
+Include previous scrape,2026-10-22,2026-11-20,Kwun Tong,5,1,0,5,0,1,0,3,1,0
+Include previous scrape,2026-10-22,2026-11-20,North,7,4,3,4,0,1,0,5,2,2
+Include previous scrape,2026-10-22,2026-11-20,Sai Kung,45,37,25,18,2,5,7,24,15,14
+Include previous scrape,2026-10-22,2026-11-20,Sha Tin,13,10,5,7,1,4,1,8,7,5
+Include previous scrape,2026-10-22,2026-11-20,Sham Shui Po,51,48,40,10,1,6,2,12,12,10
+Include previous scrape,2026-10-22,2026-11-20,Southern,86,85,85,1,0,0,0,4,3,3
+Include previous scrape,2026-10-22,2026-11-20,Tai Po,10,7,5,5,0,2,0,8,6,5
+Include previous scrape,2026-10-22,2026-11-20,Tsuen Wan,4,4,3,1,0,1,0,4,4,3
+Include previous scrape,2026-10-22,2026-11-20,Tuen Mun,7,8,7,0,0,0,1,4,5,4
+Include previous scrape,2026-10-22,2026-11-20,Wan Chai,484,409,370,104,10,20,19,51,35,27
+Include previous scrape,2026-10-22,2026-11-20,Wong Tai Sin,3,0,0,3,0,0,0,2,0,0
+Include previous scrape,2026-10-22,2026-11-20,Yau Tsim Mong,812,587,484,302,26,84,19,131,106,92
+Include previous scrape,2026-10-22,2026-11-20,Yuen Long,10,14,9,0,1,0,5,8,9,7

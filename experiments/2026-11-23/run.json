@@ -1,0 +1,65 @@
+{
+  "snapshots": {
+    "2026-06-27": {
+      "sha256": "026d98c09fdb5e7b73b42c7413f359621b6fc87c9163a0dd8fcf8cd1dd9588e1",
+      "rows": 6734,
+      "filterable_rows": 6046
+    },
+    "2026-09-20": {
+      "sha256": "42513d2d330ac57df5682ac8b8c5fb90c098d8c7ad7b78e50bdc029704d1be04",
+      "rows": 6614,
+      "filterable_rows": 5584
+    }
+  },
+  "nights": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60
+  ],
+  "budgets_hkd_night": [
+    200,
+    250,
+    300
+  ],
+  "guests": 1,
+  "room": "Private room",
+  "required_amenity": "Kitchen",
+  "holdout": "Remove all matching rows from one globally largest matching host in each scenario; ties break by input index."
+}

@@ -1,0 +1,20 @@
+{
+  "listing_sha256": "42513d2d330ac57df5682ac8b8c5fb90c098d8c7ad7b78e50bdc029704d1be04",
+  "listings": 6614,
+  "accounts": 1533,
+  "fixed_k": 3,
+  "fixed_cluster": "C2",
+  "fixed_c2_listings": 2219,
+  "bootstrap_draws": 2000,
+  "confidence_interval": 0.95,
+  "seed": 3111,
+  "map_min_listings": 50,
+  "shortlist_example": {
+    "nights": 45,
+    "guest_count": 1,
+    "budget_hkd_per_night": 250,
+    "room_type": "Private room",
+    "amenity": "Kitchen"
+  },
+  "stay_ablation": "Drop only the transformed minimum_nights column after fitting baseline scaling."
+}

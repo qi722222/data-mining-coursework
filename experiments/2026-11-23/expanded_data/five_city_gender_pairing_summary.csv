@@ -1,0 +1,41 @@
+city,property_scope,guest_gender_label,host_gender_label,observed_pair_pct,rewired_low_pct,rewired_high_pct,source,rewired_midpoint_pct,observed_host_pct_within_guest_label,rewired_midpoint_host_pct_within_guest_label,observed_minus_rewired_midpoint_pp
+Amsterdam,Entire property,F,F,30.230,29.390,29.440,https://doi.org/10.1140/epjds/s13688-019-0189-5,29.415,56.589,55.064,1.526
+Amsterdam,Entire property,F,M,23.190,23.980,24.030,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.005,43.411,44.936,-1.526
+Amsterdam,Entire property,M,F,24.820,25.610,25.650,https://doi.org/10.1140/epjds/s13688-019-0189-5,25.630,53.285,55.024,-1.739
+Amsterdam,Entire property,M,M,21.760,20.930,20.970,https://doi.org/10.1140/epjds/s13688-019-0189-5,20.950,46.715,44.976,1.739
+Chicago,Entire property,F,F,34.810,33.570,33.660,https://doi.org/10.1140/epjds/s13688-019-0189-5,33.615,59.302,57.266,2.036
+Chicago,Entire property,F,M,23.890,25.040,25.130,https://doi.org/10.1140/epjds/s13688-019-0189-5,25.085,40.698,42.734,-2.036
+Chicago,Entire property,M,F,22.450,23.600,23.690,https://doi.org/10.1140/epjds/s13688-019-0189-5,23.645,54.372,57.252,-2.880
+Chicago,Entire property,M,M,18.840,17.610,17.700,https://doi.org/10.1140/epjds/s13688-019-0189-5,17.655,45.628,42.748,2.880
+Dublin,Entire property,F,F,37.800,35.170,35.400,https://doi.org/10.1140/epjds/s13688-019-0189-5,35.285,62.294,58.140,4.154
+Dublin,Entire property,F,M,22.880,25.290,25.520,https://doi.org/10.1140/epjds/s13688-019-0189-5,25.405,37.706,41.860,-4.154
+Dublin,Entire property,M,F,20.440,22.850,23.080,https://doi.org/10.1140/epjds/s13688-019-0189-5,22.965,51.997,58.420,-6.423
+Dublin,Entire property,M,M,18.870,16.230,16.460,https://doi.org/10.1140/epjds/s13688-019-0189-5,16.345,48.003,41.580,6.423
+Hong Kong,Entire property,F,F,33.790,33.240,33.330,https://doi.org/10.1140/epjds/s13688-019-0189-5,33.285,58.410,57.542,0.868
+Hong Kong,Entire property,F,M,24.060,24.510,24.610,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.560,41.590,42.458,-0.868
+Hong Kong,Entire property,M,F,23.720,24.160,24.270,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.215,56.262,57.443,-1.181
+Hong Kong,Entire property,M,M,18.440,17.890,17.990,https://doi.org/10.1140/epjds/s13688-019-0189-5,17.940,43.738,42.557,1.181
+Nashville,Entire property,F,F,41.780,41.290,41.490,https://doi.org/10.1140/epjds/s13688-019-0189-5,41.390,65.179,64.581,0.598
+Nashville,Entire property,F,M,22.320,22.600,22.800,https://doi.org/10.1140/epjds/s13688-019-0189-5,22.700,34.821,35.419,-0.598
+Nashville,Entire property,M,F,22.860,23.140,23.340,https://doi.org/10.1140/epjds/s13688-019-0189-5,23.240,63.659,64.735,-1.076
+Nashville,Entire property,M,M,13.050,12.560,12.760,https://doi.org/10.1140/epjds/s13688-019-0189-5,12.660,36.341,35.265,1.076
+Amsterdam,Shared property,F,F,29.270,28.550,28.620,https://doi.org/10.1140/epjds/s13688-019-0189-5,28.585,59.407,58.017,1.390
+Amsterdam,Shared property,F,M,20.000,20.650,20.720,https://doi.org/10.1140/epjds/s13688-019-0189-5,20.685,40.593,41.983,-1.390
+Amsterdam,Shared property,M,F,28.720,29.380,29.440,https://doi.org/10.1140/epjds/s13688-019-0189-5,29.410,56.613,57.985,-1.372
+Amsterdam,Shared property,M,M,22.010,21.280,21.340,https://doi.org/10.1140/epjds/s13688-019-0189-5,21.310,43.387,42.015,1.372
+Chicago,Shared property,F,F,32.910,31.500,31.580,https://doi.org/10.1140/epjds/s13688-019-0189-5,31.540,58.527,56.101,2.426
+Chicago,Shared property,F,M,23.320,24.640,24.720,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.680,41.473,43.899,-2.426
+Chicago,Shared property,M,F,23.210,24.530,24.610,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.570,53.015,56.134,-3.119
+Chicago,Shared property,M,M,20.570,19.160,19.240,https://doi.org/10.1140/epjds/s13688-019-0189-5,19.200,46.985,43.866,3.119
+Dublin,Shared property,F,F,29.590,30.880,31.470,https://doi.org/10.1140/epjds/s13688-019-0189-5,31.175,51.256,53.847,-2.592
+Dublin,Shared property,F,M,28.140,26.590,26.850,https://doi.org/10.1140/epjds/s13688-019-0189-5,26.720,48.744,46.153,2.592
+Dublin,Shared property,M,F,24.240,22.680,22.940,https://doi.org/10.1140/epjds/s13688-019-0189-5,22.810,57.346,53.969,3.377
+Dublin,Shared property,M,M,18.030,19.320,19.590,https://doi.org/10.1140/epjds/s13688-019-0189-5,19.455,42.654,46.031,-3.377
+Hong Kong,Shared property,F,F,33.890,33.250,33.370,https://doi.org/10.1140/epjds/s13688-019-0189-5,33.310,59.114,58.107,1.007
+Hong Kong,Shared property,F,M,23.440,23.960,24.070,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.015,40.886,41.893,-1.007
+Hong Kong,Shared property,M,F,24.280,24.790,24.910,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.850,56.888,58.231,-1.342
+Hong Kong,Shared property,M,M,18.400,17.770,17.880,https://doi.org/10.1140/epjds/s13688-019-0189-5,17.825,43.112,41.769,1.342
+Nashville,Shared property,F,F,42.550,42.330,42.600,https://doi.org/10.1140/epjds/s13688-019-0189-5,42.465,57.883,57.768,0.116
+Nashville,Shared property,F,M,30.960,30.910,31.180,https://doi.org/10.1140/epjds/s13688-019-0189-5,31.045,42.117,42.232,-0.116
+Nashville,Shared property,M,F,15.320,15.270,15.540,https://doi.org/10.1140/epjds/s13688-019-0189-5,15.405,57.833,58.154,-0.321
+Nashville,Shared property,M,M,11.170,10.950,11.220,https://doi.org/10.1140/epjds/s13688-019-0189-5,11.085,42.167,41.846,0.321

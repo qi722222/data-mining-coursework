@@ -1,0 +1,145 @@
+stay_scope,sample,room_type,district,quote_pairs,host_accounts,earlier_lead_days_median,later_lead_days_median,later_change_pct_median,later_change_pct_q25,later_change_pct_q75,equal_host_later_change_pct_median,later_cheaper_pct,same_price_pct,later_more_expensive_pct,later_lead_0_to_14_days
+All lengths,All pairs,All types,Hong Kong,158,71,224.500,136.500,-6.148,-12.372,0.000,-6.221,74.051,7.595,18.354,11
+All lengths,All pairs,All types,Central & Western,19,15,187.000,98.000,-6.034,-12.927,-0.271,-6.904,73.684,15.789,10.526,3
+All lengths,All pairs,All types,Eastern,4,3,200.500,112.000,-6.866,-9.490,-6.181,-7.484,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Islands,10,9,156.500,67.500,-2.918,-10.813,1.244,-5.836,50.000,10.000,40.000,2
+All lengths,All pairs,All types,Kowloon City,3,2,277.000,188.000,-12.370,-15.372,74.996,29.812,66.667,0.000,33.333,0
+All lengths,All pairs,All types,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Kwun Tong,1,1,115.000,27.000,13.338,13.338,13.338,13.338,0.000,0.000,100.000,0
+All lengths,All pairs,All types,Sai Kung,2,2,183.000,97.000,-16.646,-18.138,-15.154,-16.646,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Sham Shui Po,4,1,277.000,188.000,-16.056,-18.497,-13.671,-16.056,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+All lengths,All pairs,All types,Wan Chai,21,15,186.000,100.000,-6.665,-6.667,-0.320,-6.666,76.190,0.000,23.810,3
+All lengths,All pairs,All types,Yau Tsim Mong,89,26,277.000,188.000,-2.778,-12.090,0.000,-6.122,73.034,8.989,17.978,3
+All lengths,All pairs,All types,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Hong Kong,86,45,248.000,161.500,-8.033,-13.345,-0.786,-6.221,79.070,3.488,17.442,7
+All lengths,All pairs,Entire home/apt,Central & Western,12,9,275.000,186.000,-9.234,-13.660,-1.517,-10.303,83.333,16.667,0.000,0
+All lengths,All pairs,Entire home/apt,Eastern,2,2,250.000,162.000,-11.496,-13.502,-9.490,-11.496,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Islands,10,9,156.500,67.500,-2.918,-10.813,1.244,-5.836,50.000,10.000,40.000,2
+All lengths,All pairs,Entire home/apt,Kowloon City,3,2,277.000,188.000,-12.370,-15.372,74.996,29.812,66.667,0.000,33.333,0
+All lengths,All pairs,Entire home/apt,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Kwun Tong,1,1,115.000,27.000,13.338,13.338,13.338,13.338,0.000,0.000,100.000,0
+All lengths,All pairs,Entire home/apt,Sai Kung,2,2,183.000,97.000,-16.646,-18.138,-15.154,-16.646,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Sham Shui Po,4,1,277.000,188.000,-16.056,-18.497,-13.671,-16.056,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+All lengths,All pairs,Entire home/apt,Wan Chai,9,8,186.000,98.000,-1.388,-9.778,0.606,-3.028,66.667,0.000,33.333,3
+All lengths,All pairs,Entire home/apt,Yau Tsim Mong,39,14,272.000,188.000,-8.581,-12.281,-1.642,-5.776,84.615,0.000,15.385,2
+All lengths,All pairs,Entire home/apt,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+All lengths,All pairs,Private room,Hong Kong,68,27,218.000,131.500,-2.235,-6.666,0.000,-6.146,70.588,8.824,20.588,4
+All lengths,All pairs,Private room,Central & Western,6,5,133.000,46.500,-4.602,-8.767,-0.261,-2.627,66.667,0.000,33.333,3
+All lengths,All pairs,Private room,Eastern,2,1,176.500,87.500,-6.114,-6.181,-6.047,-6.114,100.000,0.000,0.000,0
+All lengths,All pairs,Private room,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+All lengths,All pairs,Private room,Wan Chai,12,8,219.500,133.000,-6.666,-6.666,-3.925,-6.666,83.333,0.000,16.667,0
+All lengths,All pairs,Private room,Yau Tsim Mong,47,13,302.000,218.000,-1.336,-6.405,0.000,-6.098,65.957,12.766,21.277,1
+All lengths,All pairs,Shared room,Hong Kong,4,3,158.000,69.000,0.000,-3.147,0.000,0.000,25.000,75.000,0.000,0
+All lengths,All pairs,Shared room,Central & Western,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0
+All lengths,All pairs,Shared room,Yau Tsim Mong,3,2,158.000,69.000,0.000,-6.294,0.000,-6.294,33.333,66.667,0.000,0
+All lengths,Excluding previous scrape,All types,Hong Kong,136,59,224.500,136.500,-6.253,-12.409,-0.166,-6.578,77.206,8.824,13.971,9
+All lengths,Excluding previous scrape,All types,Central & Western,17,13,218.000,129.000,-6.577,-13.267,-0.541,-8.037,76.471,17.647,5.882,3
+All lengths,Excluding previous scrape,All types,Eastern,4,3,200.500,112.000,-6.866,-9.490,-6.181,-7.484,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Islands,7,6,160.000,71.000,0.000,-13.326,12.795,-5.816,42.857,14.286,42.857,1
+All lengths,Excluding previous scrape,All types,Kowloon City,2,2,277.000,188.000,-15.372,-16.874,-13.871,-15.372,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Sham Shui Po,4,1,277.000,188.000,-16.056,-18.497,-13.671,-16.056,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,All types,Wan Chai,17,13,186.000,97.000,-6.665,-7.579,-1.388,-6.665,82.353,0.000,17.647,3
+All lengths,Excluding previous scrape,All types,Yau Tsim Mong,79,21,277.000,188.000,-5.402,-11.963,-0.042,-6.146,74.684,10.127,15.190,2
+All lengths,Excluding previous scrape,All types,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Hong Kong,70,36,272.000,186.000,-11.652,-13.656,-2.461,-6.705,85.714,4.286,10.000,5
+All lengths,Excluding previous scrape,Entire home/apt,Central & Western,11,8,277.000,188.000,-12.434,-13.663,-3.034,-11.369,81.818,18.182,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Eastern,2,2,250.000,162.000,-11.496,-13.502,-9.490,-11.496,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Islands,7,6,160.000,71.000,0.000,-13.326,12.795,-5.816,42.857,14.286,42.857,1
+All lengths,Excluding previous scrape,Entire home/apt,Kowloon City,2,2,277.000,188.000,-15.372,-16.874,-13.871,-15.372,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Sham Shui Po,4,1,277.000,188.000,-16.056,-18.497,-13.671,-16.056,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Entire home/apt,Wan Chai,7,7,186.000,97.000,-4.669,-11.574,-0.854,-4.669,85.714,0.000,14.286,3
+All lengths,Excluding previous scrape,Entire home/apt,Yau Tsim Mong,32,10,274.500,188.000,-7.940,-12.384,-4.483,-5.776,90.625,0.000,9.375,1
+All lengths,Excluding previous scrape,Entire home/apt,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Private room,Hong Kong,62,23,212.000,123.000,-2.606,-6.667,0.000,-6.146,70.968,9.677,19.355,4
+All lengths,Excluding previous scrape,Private room,Central & Western,5,4,97.000,8.000,-6.577,-9.497,-2.627,-5.332,80.000,0.000,20.000,3
+All lengths,Excluding previous scrape,Private room,Eastern,2,1,176.500,87.500,-6.114,-6.181,-6.047,-6.114,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Private room,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+All lengths,Excluding previous scrape,Private room,Wan Chai,10,6,202.000,113.000,-6.666,-6.667,-3.283,-6.666,80.000,0.000,20.000,0
+All lengths,Excluding previous scrape,Private room,Yau Tsim Mong,44,12,292.000,203.000,-1.469,-6.665,0.000,-6.122,65.909,13.636,20.455,1
+All lengths,Excluding previous scrape,Shared room,Hong Kong,4,3,158.000,69.000,0.000,-3.147,0.000,0.000,25.000,75.000,0.000,0
+All lengths,Excluding previous scrape,Shared room,Central & Western,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0
+All lengths,Excluding previous scrape,Shared room,Yau Tsim Mong,3,2,158.000,69.000,0.000,-6.294,0.000,-6.294,33.333,66.667,0.000,0
+28–31 nights,All pairs,All types,Hong Kong,66,37,203.000,114.000,-6.666,-12.178,-5.985,-6.240,84.848,6.061,9.091,5
+28–31 nights,All pairs,All types,Central & Western,6,6,135.500,46.500,-4.077,-8.504,-0.657,-4.077,66.667,16.667,16.667,3
+28–31 nights,All pairs,All types,Eastern,3,2,177.000,88.000,-6.248,-10.878,-6.114,-10.811,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Islands,2,2,137.000,50.500,12.970,3.419,22.521,12.970,50.000,0.000,50.000,0
+28–31 nights,All pairs,All types,Kowloon City,1,1,277.000,188.000,-18.375,-18.375,-18.375,-18.375,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Sham Shui Po,3,1,277.000,188.000,-18.303,-18.690,-15.781,-18.303,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+28–31 nights,All pairs,All types,Wan Chai,15,11,201.000,112.000,-6.665,-6.666,-2.175,-6.665,80.000,0.000,20.000,1
+28–31 nights,All pairs,All types,Yau Tsim Mong,30,12,205.500,116.500,-8.162,-12.127,-6.168,-6.409,86.667,10.000,3.333,1
+28–31 nights,All pairs,All types,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Hong Kong,36,18,274.000,188.000,-12.090,-18.176,-6.250,-6.409,91.667,0.000,8.333,1
+28–31 nights,All pairs,Entire home/apt,Central & Western,2,2,252.000,163.000,-11.883,-15.062,-8.705,-11.883,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Eastern,1,1,224.000,136.000,-15.508,-15.508,-15.508,-15.508,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Islands,2,2,137.000,50.500,12.970,3.419,22.521,12.970,50.000,0.000,50.000,0
+28–31 nights,All pairs,Entire home/apt,Kowloon City,1,1,277.000,188.000,-18.375,-18.375,-18.375,-18.375,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Sham Shui Po,3,1,277.000,188.000,-18.303,-18.690,-15.781,-18.303,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+28–31 nights,All pairs,Entire home/apt,Wan Chai,3,3,186.000,97.000,-1.388,-3.028,-0.391,-1.388,66.667,0.000,33.333,1
+28–31 nights,All pairs,Entire home/apt,Yau Tsim Mong,19,6,277.000,188.000,-12.090,-15.174,-7.727,-6.409,94.737,0.000,5.263,0
+28–31 nights,All pairs,Entire home/apt,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+28–31 nights,All pairs,Private room,Hong Kong,29,18,186.000,97.000,-6.248,-6.667,-2.962,-6.448,79.310,10.345,10.345,4
+28–31 nights,All pairs,Private room,Central & Western,3,3,94.000,5.000,-2.627,-6.062,-1.050,-2.627,66.667,0.000,33.333,3
+28–31 nights,All pairs,Private room,Eastern,2,1,176.500,87.500,-6.114,-6.181,-6.047,-6.114,100.000,0.000,0.000,0
+28–31 nights,All pairs,Private room,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+28–31 nights,All pairs,Private room,Wan Chai,12,8,219.500,133.000,-6.666,-6.666,-3.925,-6.666,83.333,0.000,16.667,0
+28–31 nights,All pairs,Private room,Yau Tsim Mong,11,6,187.000,98.000,-6.146,-6.667,-3.001,-6.406,72.727,27.273,0.000,1
+28–31 nights,All pairs,Shared room,Hong Kong,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0
+28–31 nights,All pairs,Shared room,Central & Western,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Hong Kong,59,32,201.000,112.000,-6.666,-12.403,-5.753,-6.236,84.746,6.780,8.475,5
+28–31 nights,Excluding previous scrape,All types,Central & Western,6,6,135.500,46.500,-4.077,-8.504,-0.657,-4.077,66.667,16.667,16.667,3
+28–31 nights,Excluding previous scrape,All types,Eastern,3,2,177.000,88.000,-6.248,-10.878,-6.114,-10.811,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Islands,1,1,153.000,64.000,32.072,32.072,32.072,32.072,0.000,0.000,100.000,0
+28–31 nights,Excluding previous scrape,All types,Kowloon City,1,1,277.000,188.000,-18.375,-18.375,-18.375,-18.375,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Sham Shui Po,3,1,277.000,188.000,-18.303,-18.690,-15.781,-18.303,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,All types,Wan Chai,13,9,186.000,97.000,-4.669,-6.666,-1.388,-4.669,76.923,0.000,23.077,1
+28–31 nights,Excluding previous scrape,All types,Yau Tsim Mong,26,10,205.500,116.500,-7.058,-12.122,-6.168,-6.409,88.462,11.538,0.000,1
+28–31 nights,Excluding previous scrape,All types,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Hong Kong,31,15,276.000,188.000,-12.090,-18.272,-6.418,-6.578,93.548,0.000,6.452,1
+28–31 nights,Excluding previous scrape,Entire home/apt,Central & Western,2,2,252.000,163.000,-11.883,-15.062,-8.705,-11.883,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Eastern,1,1,224.000,136.000,-15.508,-15.508,-15.508,-15.508,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Islands,1,1,153.000,64.000,32.072,32.072,32.072,32.072,0.000,0.000,100.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Kowloon City,1,1,277.000,188.000,-18.375,-18.375,-18.375,-18.375,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Kwai Tsing,1,1,188.000,99.000,-12.409,-12.409,-12.409,-12.409,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Sai Kung,1,1,125.000,37.000,-19.630,-19.630,-19.630,-19.630,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Sha Tin,1,1,238.000,149.000,-6.590,-6.590,-6.590,-6.590,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Sham Shui Po,3,1,277.000,188.000,-18.303,-18.690,-15.781,-18.303,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Southern,1,1,260.000,171.000,-6.819,-6.819,-6.819,-6.819,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Wan Chai,3,3,186.000,97.000,-1.388,-3.028,-0.391,-1.388,66.667,0.000,33.333,1
+28–31 nights,Excluding previous scrape,Entire home/apt,Yau Tsim Mong,15,4,277.000,188.000,-12.090,-18.235,-9.103,-6.409,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Entire home/apt,Yuen Long,1,1,277.000,188.000,-12.635,-12.635,-12.635,-12.635,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Private room,Hong Kong,27,16,179.000,90.000,-6.231,-6.667,-2.794,-6.188,77.778,11.111,11.111,4
+28–31 nights,Excluding previous scrape,Private room,Central & Western,3,3,94.000,5.000,-2.627,-6.062,-1.050,-2.627,66.667,0.000,33.333,3
+28–31 nights,Excluding previous scrape,Private room,Eastern,2,1,176.500,87.500,-6.114,-6.181,-6.047,-6.114,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Private room,Tai Po,1,1,187.000,98.000,-6.231,-6.231,-6.231,-6.231,100.000,0.000,0.000,0
+28–31 nights,Excluding previous scrape,Private room,Wan Chai,10,6,202.000,113.000,-6.666,-6.667,-3.283,-6.666,80.000,0.000,20.000,0
+28–31 nights,Excluding previous scrape,Private room,Yau Tsim Mong,11,6,187.000,98.000,-6.146,-6.667,-3.001,-6.406,72.727,27.273,0.000,1
+28–31 nights,Excluding previous scrape,Shared room,Hong Kong,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0
+28–31 nights,Excluding previous scrape,Shared room,Central & Western,1,1,174.000,85.000,0.000,0.000,0.000,0.000,0.000,100.000,0.000,0

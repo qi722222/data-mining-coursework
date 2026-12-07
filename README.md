@@ -1,12 +1,12 @@
 # Beyond Room Type
 
-AIAA3111 Introduction to Data Mining · Group 3
+AIAA 3111 Introduction to Data Mining · Group 3
 
-This project compares two ways to segment Hong Kong Airbnb supply. Under listing weighting each listing has weight 1. Under account weighting each listing has weight `1 / n`, where `n` is the number of listings from that account in the snapshot. The main comparison uses the same input features and three clusters. Prices and geography are used to interpret the clusters after fitting.
+This project studies the supply of Airbnb listings in Hong Kong. We compare listing weighting, where each listing receives weight 1, with host-account weighting, where each listing receives weight `1 / n` for an account with `n` listings in the snapshot. The main comparison uses the same input features and three clusters. Price and geography are used to interpret the clusters after fitting.
 
-## Setup
+## 1. Environment and data
 
-Use Python 3.12. Run these commands from the repository root.
+Run all commands from this folder using Python 3.12. On macOS or Linux:
 
 ```sh
 python3.12 -m venv .venv
@@ -14,57 +14,95 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Download the fixed Hong Kong snapshots and district boundaries from [Inside Airbnb](https://insideairbnb.com/get-the-data/).
+On Windows, create the environment with `py -3.12 -m venv .venv`. The download and run commands below use a shell such as Git Bash, where you can activate it with `source .venv/Scripts/activate`.
 
-```sh
-mkdir -p data
-curl -fL 'https://data.insideairbnb.com/china/hk/hong-kong/2026-09-20/data/listings.csv.gz' \
-  -o data/hong-kong-2026-09-20-listings.csv.gz
-curl -fL 'https://data.insideairbnb.com/china/hk/hong-kong/2026-06-27/data/listings.csv.gz' \
-  -o data/hong-kong-2026-06-27-listings.csv.gz
-curl -fL 'https://data.insideairbnb.com/china/hk/hong-kong/2026-09-20/visualisations/neighbourhoods.geojson' \
-  -o data/hong-kong-2026-09-20-neighbourhoods.geojson
+Follow [DATA_SOURCES.md](DATA_SOURCES.md) to download the two listing snapshots and district boundaries needed for the main analysis. The same guide lists the extra inputs for the supplementary analyses.
+
+## 2. Source files
+
+```text
+.
+├── README.md
+├── DATA_SOURCES.md
+├── requirements.txt
+├── scripts/
+│   ├── kmeans_baseline.py       # Preprocessing, K-Means and baseline cluster profiles
+│   ├── market_checks.py         # Ward, GMM, feature ablations and cross-quarter validation
+│   ├── account_sensitivity.py   # Account weighting and held-out-account price checks
+│   ├── mixed_type_check.py      # K-prototypes comparison
+│   ├── followup_checks.py       # Minimum-stay ablation, fixed-cluster maps, shortlist example
+│   ├── weighting_diagnostics.py # Cluster changes by room type and account concentration
+│   ├── quote_timing.py          # Same-listing, same-date quote comparisons
+│   ├── calendar_availability.py # Two-snapshot availability comparison
+│   ├── availability_history.py # Availability across four releases
+│   └── gender_pairing.py        # Historical gender-pairing summaries and optional review audit
+├── demo/
+│   ├── build.py                 # Builds the offline shortlist browser demo
+│   ├── sensitivity.py           # Stay-length and budget sensitivity for the shortlist
+│   ├── mtr_access.py            # Distance to MTR access points
+│   └── index.template.html, styles.css, app.js, shortlist.js
+├── docs/
+│   └── *.csv                    # Published aggregate tables for historical comparisons
+└── data/
+    └── hong-kong-igeocom-2026-11-23.zip  # Fixed source archive for the MTR analysis
 ```
 
-The September snapshot contains 6,614 listings. The June snapshot contains 6,734. Inside Airbnb releases the datasets under CC BY 4.0. The dates in the paths identify the downloads and can differ from the per-listing scrape dates.
+`data/` holds input files. The commands below write new results to `experiments/reproduced/`. Keep the filenames above when copying the source, since several scripts import their peers from the same directory.
 
-## Run the analyses
+## 3. Main analysis
+
+Run the K-Means baseline first. Its labels are inputs to the market, account sensitivity and minimum-stay analyses. The June listings feed the cross-quarter check.
 
 ```sh
 sept=data/hong-kong-2026-09-20-listings.csv.gz
 june=data/hong-kong-2026-06-27-listings.csv.gz
 geo=data/hong-kong-2026-09-20-neighbourhoods.geojson
-results=experiments/2026-11-19
+out=experiments/reproduced
+baseline="$out/baseline"
 
-python scripts/kmeans_baseline.py --listings "$sept" --output "$results"
-
-python scripts/market_checks.py --listings "$sept" --baseline "$results" \
-  --geojson "$geo" --earlier "$june" --output "$results/market_checks"
-
-python scripts/account_sensitivity.py --listings "$sept" --baseline "$results" \
-  --output "$results/market_checks"
-
-python scripts/mixed_type_check.py --listings "$sept" --output "$results/market_checks"
-
-followups=experiments/2026-11-21
-python scripts/followup_checks.py --listings "$sept" --baseline "$results" \
-  --geojson "$geo" --output "$followups"
-
-python scripts/render_poster.py --followups "$followups" \
-  --pdf poster/Group3_Poster_Updated.pdf --preview poster/Group3_Poster_Updated.png
+python scripts/kmeans_baseline.py --listings "$sept" --output "$baseline"
+python scripts/market_checks.py --listings "$sept" --baseline "$baseline" \
+  --geojson "$geo" --earlier "$june" --output "$out/market"
+python scripts/account_sensitivity.py --listings "$sept" --baseline "$baseline" \
+  --output "$out/account_weighting"
+python scripts/mixed_type_check.py --listings "$sept" --output "$out/kprototypes"
+python scripts/followup_checks.py --listings "$sept" --baseline "$baseline" \
+  --geojson "$geo" --output "$out/minimum_stay"
+python scripts/weighting_diagnostics.py --listings "$june" "$sept" \
+  --output "$out/weighting_diagnostics"
 ```
 
-| Script | Outputs |
+| Output directory | Main files |
 | --- | --- |
-| `kmeans_baseline.py` | K-Means sweep over `k=2–8`, listing labels, cluster profiles, and price coverage |
-| `market_checks.py` | Ward and GMM comparisons, feature ablations, host stability, June-to-September transfer, within-room-type prices, and district maps |
-| `account_sensitivity.py` | Account-weight sweep, cluster flows, and price comparisons on held-out host accounts |
-| `mixed_type_check.py` | K-prototypes comparisons with three categorical cost weights and two account-weighting settings |
-| `followup_checks.py` | Minimum-stay ablation at `k=3,4` with fixed scaling, paired maps for fixed C2 with 2,000 account-bootstrap draws, and a reproducible 45-night shortlist example |
-| `render_poster.py` | A vector PDF at 80 × 100 cm and a PNG preview in `poster/` |
+| `baseline/` | `k_sweep.csv`, `labels.csv.gz`, `cluster_profiles_all_k.csv`, `price_coverage_all_k.csv`, per-cluster plots and `run.json` |
+| `market/` | `alternative_models.csv`, `feature_ablation.csv`, `cross_quarter.csv`, `host_weighted_profiles.csv`, `prices_within_room_type.csv` and district maps |
+| `account_weighting/` | `account_weight_path.csv`, `account_weighted_k_sweep_profiles.csv`, `price_prediction_held_out_hosts.csv` and cluster transition figures |
+| `kprototypes/` | `kprototypes_summary.csv` and `kprototypes_profiles.csv` |
+| `minimum_stay/` | `stay_ablation_summary.csv`, `fixed_c2_district_weights.csv` and the 45-night `shortlist_example.csv` |
+| `weighting_diagnostics/` | `cluster_flows.csv` and room-type and account concentration tables |
 
-The two experiment folders record the input hashes and settings. `run.json` also logs the feature blocks and library versions. Input snapshots and generated artifacts are local to each checkout.
+## 4. Shortlist demo and supplementary analyses
 
-## Product direction
+Run these commands with `out` defined as above. The browser demo uses the September listings and boundaries. Open the generated HTML file directly in a browser. The demo filters the historical snapshot by stay length, budget, occupancy, room type and amenities. It can rank districts by listings or by distinct host accounts.
 
-The intended audience is visiting students and interns comparing districts for a 4–12 week stay in Hong Kong. A district shortlisting tool would filter historical listings by stay length, budget, occupancy and required amenities, then show the number of matching listings, distinct host accounts and the observed price range. Listing counts and account counts answer different questions about the same pool of matches. Exact quotes and availability are checked separately at booking time.
+```sh
+python demo/build.py --output "$out/demo/index.html"
+python demo/sensitivity.py --output "$out/shortlist_sensitivity"
+python demo/mtr_access.py --entrances data/hong-kong-igeocom-2026-11-23.zip \
+  --output "$out/mtr_access"
+```
+
+For calendar comparisons and the optional review audit, collect the extra inputs in [DATA_SOURCES.md](DATA_SOURCES.md). The quote-timing command uses June and September for exact-date quote matching and all four releases for the price-coverage audit.
+
+```sh
+python scripts/quote_timing.py --output "$out/quote_timing" \
+  --audit-snapshots 2025-12-27 2026-03-29 2026-06-27 2026-09-20
+python scripts/calendar_availability.py --output "$out/calendar_availability"
+python scripts/availability_history.py --output "$out/availability_history"
+python scripts/gender_pairing.py --output "$out/historical_gender_pairings.csv" \
+  --review-audit "$out/review_schema_audit.csv"
+python scripts/gender_pairing.py --input docs/airbnb_gender_pairings_5_cities_2019.csv \
+  --output "$out/five_city_gender_pairings.csv"
+```
+
+The calendar scripts use historical availability and stay rules. The review audit checks the fields available in the Hong Kong records. The gender-pairing analysis uses the separately published historical aggregates listed in the data guide.

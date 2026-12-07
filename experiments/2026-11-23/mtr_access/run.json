@@ -1,0 +1,39 @@
+{
+  "snapshots": {
+    "2026-06-27": {
+      "sha256": "026d98c09fdb5e7b73b42c7413f359621b6fc87c9163a0dd8fcf8cd1dd9588e1",
+      "rows": 6734
+    },
+    "2026-09-20": {
+      "sha256": "42513d2d330ac57df5682ac8b8c5fb90c098d8c7ad7b78e50bdc029704d1be04",
+      "rows": 6614
+    }
+  },
+  "entrances": {
+    "url": "https://open.hkmapservice.gov.hk/OpenData/directDownload?productName=iGeoCom&sheetName=iGeoCom&productFormat=GEOJSON",
+    "dataset_page": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-development-hkms-digital-geocom",
+    "type": "MTA",
+    "sha256": "92f699c8125f2fb45e469d87937841177f34185a1301da6f8742995251e72588",
+    "points": 611
+  },
+  "distance": "Great-circle distance in metres from the public listing coordinate to the nearest MTA point",
+  "distance_bands_m": [
+    500,
+    1000
+  ],
+  "shortlist": {
+    "nights": [
+      28,
+      29
+    ],
+    "budget_hkd_per_night": 250,
+    "guests": 1,
+    "room_type": "Private room",
+    "amenity": "Kitchen",
+    "thresholds_m": [
+      350,
+      500,
+      650
+    ]
+  }
+}

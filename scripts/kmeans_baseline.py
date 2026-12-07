@@ -51,7 +51,7 @@ def load_listings(path):
     if frame["room_type"].isna().any() or set(frame["room_type"]) - set(ROOM_TYPES):
         raise ValueError("Unexpected room types in the snapshot.")
     frame["price_hkd"] = pd.to_numeric(
-        frame["price"].str.replace(r"[$,]", "", regex=True), errors="coerce"
+        frame["price"].astype(str).str.replace(r"[$,]", "", regex=True), errors="coerce"
     )
     frame.loc[frame["price_hkd"] <= 0, "price_hkd"] = np.nan
     tokens = frame["amenities"].map(lambda value: {item.casefold().strip() for item in json.loads(value)})

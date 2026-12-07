@@ -1,0 +1,173 @@
+neighbourhood_cleansed,listings,host_accounts,nights,max_distance_m,snapshot
+Yau Tsim Mong,19,8,28,350,2026-06-27
+Wan Chai,9,4,28,350,2026-06-27
+Kowloon City,7,2,28,350,2026-06-27
+Sai Kung,6,2,28,350,2026-06-27
+Sham Shui Po,6,2,28,350,2026-06-27
+Eastern,5,2,28,350,2026-06-27
+Central & Western,4,2,28,350,2026-06-27
+Sha Tin,4,1,28,350,2026-06-27
+Wong Tai Sin,1,1,28,350,2026-06-27
+Yau Tsim Mong,19,8,28,500,2026-06-27
+Wan Chai,12,5,28,500,2026-06-27
+Sham Shui Po,8,2,28,500,2026-06-27
+Kowloon City,7,2,28,500,2026-06-27
+Sai Kung,6,2,28,500,2026-06-27
+Central & Western,5,2,28,500,2026-06-27
+Eastern,5,2,28,500,2026-06-27
+Sha Tin,4,1,28,500,2026-06-27
+Kwun Tong,1,1,28,500,2026-06-27
+Wong Tai Sin,1,1,28,500,2026-06-27
+Yau Tsim Mong,19,8,28,650,2026-06-27
+Wan Chai,12,5,28,650,2026-06-27
+Kowloon City,8,3,28,650,2026-06-27
+Sham Shui Po,8,2,28,650,2026-06-27
+Sai Kung,6,2,28,650,2026-06-27
+Central & Western,5,2,28,650,2026-06-27
+Eastern,5,2,28,650,2026-06-27
+Sha Tin,4,1,28,650,2026-06-27
+Kwun Tong,2,1,28,650,2026-06-27
+Wong Tai Sin,1,1,28,650,2026-06-27
+Yau Tsim Mong,19,8,28,Any,2026-06-27
+Wan Chai,12,5,28,Any,2026-06-27
+Kowloon City,8,3,28,Any,2026-06-27
+Sai Kung,7,3,28,Any,2026-06-27
+Sham Shui Po,8,2,28,Any,2026-06-27
+Sha Tin,6,2,28,Any,2026-06-27
+Central & Western,5,2,28,Any,2026-06-27
+Eastern,5,2,28,Any,2026-06-27
+North,2,2,28,Any,2026-06-27
+Kwun Tong,2,1,28,Any,2026-06-27
+Tai Po,1,1,28,Any,2026-06-27
+Wong Tai Sin,1,1,28,Any,2026-06-27
+Yau Tsim Mong,153,15,29,350,2026-06-27
+Wan Chai,124,9,29,350,2026-06-27
+Sham Shui Po,35,8,29,350,2026-06-27
+Central & Western,115,7,29,350,2026-06-27
+Eastern,55,6,29,350,2026-06-27
+Kowloon City,8,3,29,350,2026-06-27
+Sai Kung,6,2,29,350,2026-06-27
+Sha Tin,4,1,29,350,2026-06-27
+Wong Tai Sin,1,1,29,350,2026-06-27
+Yuen Long,1,1,29,350,2026-06-27
+Yau Tsim Mong,164,15,29,500,2026-06-27
+Wan Chai,154,10,29,500,2026-06-27
+Sham Shui Po,39,8,29,500,2026-06-27
+Central & Western,147,7,29,500,2026-06-27
+Eastern,57,6,29,500,2026-06-27
+Kowloon City,15,6,29,500,2026-06-27
+Sai Kung,7,3,29,500,2026-06-27
+Sha Tin,4,1,29,500,2026-06-27
+Kwun Tong,1,1,29,500,2026-06-27
+Wong Tai Sin,1,1,29,500,2026-06-27
+Yuen Long,1,1,29,500,2026-06-27
+Yau Tsim Mong,165,15,29,650,2026-06-27
+Wan Chai,154,10,29,650,2026-06-27
+Sham Shui Po,42,8,29,650,2026-06-27
+Central & Western,160,7,29,650,2026-06-27
+Kowloon City,22,7,29,650,2026-06-27
+Eastern,57,6,29,650,2026-06-27
+Sai Kung,7,3,29,650,2026-06-27
+Sha Tin,4,1,29,650,2026-06-27
+Kwun Tong,2,1,29,650,2026-06-27
+Wong Tai Sin,1,1,29,650,2026-06-27
+Yuen Long,1,1,29,650,2026-06-27
+Yau Tsim Mong,165,15,29,Any,2026-06-27
+Wan Chai,255,10,29,Any,2026-06-27
+Kowloon City,51,9,29,Any,2026-06-27
+Sham Shui Po,42,8,29,Any,2026-06-27
+Central & Western,160,7,29,Any,2026-06-27
+Eastern,57,6,29,Any,2026-06-27
+Sai Kung,8,4,29,Any,2026-06-27
+Sha Tin,6,2,29,Any,2026-06-27
+North,2,2,29,Any,2026-06-27
+Southern,69,1,29,Any,2026-06-27
+Kwun Tong,2,1,29,Any,2026-06-27
+Yuen Long,2,1,29,Any,2026-06-27
+Tai Po,1,1,29,Any,2026-06-27
+Wong Tai Sin,1,1,29,Any,2026-06-27
+Yau Tsim Mong,18,8,28,350,2026-09-20
+Wan Chai,15,6,28,350,2026-09-20
+Eastern,7,3,28,350,2026-09-20
+Central & Western,4,3,28,350,2026-09-20
+Kowloon City,7,2,28,350,2026-09-20
+Sai Kung,6,2,28,350,2026-09-20
+Sha Tin,2,1,28,350,2026-09-20
+Sham Shui Po,2,1,28,350,2026-09-20
+Yuen Long,1,1,28,350,2026-09-20
+Yau Tsim Mong,18,8,28,500,2026-09-20
+Wan Chai,17,7,28,500,2026-09-20
+Eastern,7,3,28,500,2026-09-20
+Sai Kung,7,3,28,500,2026-09-20
+Central & Western,4,3,28,500,2026-09-20
+Kowloon City,7,2,28,500,2026-09-20
+Sham Shui Po,4,1,28,500,2026-09-20
+Sha Tin,2,1,28,500,2026-09-20
+Kwun Tong,1,1,28,500,2026-09-20
+Yuen Long,1,1,28,500,2026-09-20
+Yau Tsim Mong,18,8,28,650,2026-09-20
+Wan Chai,17,7,28,650,2026-09-20
+Sai Kung,8,4,28,650,2026-09-20
+Kowloon City,8,3,28,650,2026-09-20
+Eastern,7,3,28,650,2026-09-20
+Central & Western,4,3,28,650,2026-09-20
+Sham Shui Po,4,1,28,650,2026-09-20
+Kwun Tong,2,1,28,650,2026-09-20
+Sha Tin,2,1,28,650,2026-09-20
+Yuen Long,1,1,28,650,2026-09-20
+Yau Tsim Mong,18,8,28,Any,2026-09-20
+Wan Chai,17,7,28,Any,2026-09-20
+Sai Kung,10,5,28,Any,2026-09-20
+Kowloon City,8,3,28,Any,2026-09-20
+Eastern,7,3,28,Any,2026-09-20
+Central & Western,4,3,28,Any,2026-09-20
+Sha Tin,4,2,28,Any,2026-09-20
+North,2,2,28,Any,2026-09-20
+Sham Shui Po,4,1,28,Any,2026-09-20
+Kwun Tong,2,1,28,Any,2026-09-20
+Islands,1,1,28,Any,2026-09-20
+Tai Po,1,1,28,Any,2026-09-20
+Yuen Long,1,1,28,Any,2026-09-20
+Yau Tsim Mong,146,15,29,350,2026-09-20
+Wan Chai,125,11,29,350,2026-09-20
+Central & Western,111,9,29,350,2026-09-20
+Eastern,60,7,29,350,2026-09-20
+Sham Shui Po,28,6,29,350,2026-09-20
+Kowloon City,8,3,29,350,2026-09-20
+Sai Kung,7,3,29,350,2026-09-20
+Yuen Long,2,2,29,350,2026-09-20
+Sha Tin,2,1,29,350,2026-09-20
+Yau Tsim Mong,155,15,29,500,2026-09-20
+Wan Chai,153,12,29,500,2026-09-20
+Central & Western,142,9,29,500,2026-09-20
+Eastern,62,7,29,500,2026-09-20
+Sham Shui Po,32,6,29,500,2026-09-20
+Kowloon City,14,6,29,500,2026-09-20
+Sai Kung,8,4,29,500,2026-09-20
+Yuen Long,2,2,29,500,2026-09-20
+Sha Tin,2,1,29,500,2026-09-20
+Kwun Tong,1,1,29,500,2026-09-20
+Yau Tsim Mong,156,15,29,650,2026-09-20
+Wan Chai,153,12,29,650,2026-09-20
+Central & Western,153,9,29,650,2026-09-20
+Eastern,62,7,29,650,2026-09-20
+Kowloon City,21,7,29,650,2026-09-20
+Sham Shui Po,35,6,29,650,2026-09-20
+Sai Kung,9,5,29,650,2026-09-20
+Yuen Long,2,2,29,650,2026-09-20
+Kwun Tong,2,1,29,650,2026-09-20
+Sha Tin,2,1,29,650,2026-09-20
+Yau Tsim Mong,156,15,29,Any,2026-09-20
+Wan Chai,256,12,29,Any,2026-09-20
+Central & Western,153,9,29,Any,2026-09-20
+Kowloon City,45,9,29,Any,2026-09-20
+Eastern,62,7,29,Any,2026-09-20
+Sham Shui Po,35,6,29,Any,2026-09-20
+Sai Kung,11,6,29,Any,2026-09-20
+Sha Tin,4,2,29,Any,2026-09-20
+North,2,2,29,Any,2026-09-20
+Yuen Long,2,2,29,Any,2026-09-20
+Southern,69,1,29,Any,2026-09-20
+Kwun Tong,2,1,29,Any,2026-09-20
+Islands,1,1,29,Any,2026-09-20
+Tai Po,1,1,29,Any,2026-09-20

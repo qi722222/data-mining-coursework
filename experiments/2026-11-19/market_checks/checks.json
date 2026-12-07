@@ -1,0 +1,33 @@
+{
+  "k": 3,
+  "listings": 6614,
+  "host_accounts": 1533,
+  "top_five_host_listings": 1467,
+  "top_ten_host_listings": 2016,
+  "host_weight_ari": 0.4636289576704669,
+  "host_weight_agreement_pct": 57.121257937707895,
+  "host_weight_private_room_ari": 0.0007676206464115994,
+  "host_resample_ari_q25_median_q75": [
+    0.9840378169701092,
+    0.9894169370969514,
+    0.9955089761413968
+  ],
+  "host_resample_min_median_cluster_jaccard": 0.9934895600193376,
+  "host_resample_cluster_jaccard": {
+    "1": 0.9995219831757272,
+    "2": 0.994033196416304,
+    "3": 0.9934895600193376
+  },
+  "remove_top_five_host_ari": 0.5151172715361869,
+  "cross_quarter": {
+    "june_listings": 6734,
+    "june_sha256": "026d98c09fdb5e7b73b42c7413f359621b6fc87c9163a0dd8fcf8cd1dd9588e1",
+    "june_scrape_dates": {
+      "2026-06-28": 5114,
+      "2026-07-03": 832,
+      "2026-06-29": 788
+    },
+    "shared_listing_ids": 6155,
+    "shared_id_ari_same_june_model_over_time": 0.9421280540695098
+  }
+}

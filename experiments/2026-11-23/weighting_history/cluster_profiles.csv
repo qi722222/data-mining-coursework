@@ -1,0 +1,25 @@
+source,weighting,cluster,listings,dominant_room_type,dominant_room_type_pct,median_minimum_nights,median_guest_capacity
+hong-kong-2025-12-27-listings.csv.gz,By listing,1,2611,Entire home/apt,99.234010,3.000000,2.000000
+hong-kong-2025-12-27-listings.csv.gz,By listing,2,2097,Private room,98.950882,29.000000,1.000000
+hong-kong-2025-12-27-listings.csv.gz,By listing,3,1922,Private room,95.421436,1.000000,2.000000
+hong-kong-2025-12-27-listings.csv.gz,By account,1,1662,Entire home/apt,99.699158,7.000000,2.000000
+hong-kong-2025-12-27-listings.csv.gz,By account,2,4006,Private room,97.403894,19.500000,2.000000
+hong-kong-2025-12-27-listings.csv.gz,By account,3,962,Entire home/apt,97.089397,2.000000,6.000000
+hong-kong-2026-03-29-listings.csv.gz,By listing,1,954,Private room,92.452830,1.000000,2.000000
+hong-kong-2026-03-29-listings.csv.gz,By listing,2,629,Entire home/apt,99.682035,2.000000,2.000000
+hong-kong-2026-03-29-listings.csv.gz,By listing,3,532,Entire home/apt,98.308271,1.500000,6.000000
+hong-kong-2026-03-29-listings.csv.gz,By account,1,953,Private room,92.549843,1.000000,2.000000
+hong-kong-2026-03-29-listings.csv.gz,By account,2,622,Entire home/apt,99.517685,2.000000,2.000000
+hong-kong-2026-03-29-listings.csv.gz,By account,3,540,Entire home/apt,98.333333,1.500000,6.000000
+hong-kong-2026-06-27-listings.csv.gz,By listing,1,2598,Entire home/apt,99.230177,3.000000,3.000000
+hong-kong-2026-06-27-listings.csv.gz,By listing,2,2198,Private room,98.862602,29.000000,1.000000
+hong-kong-2026-06-27-listings.csv.gz,By listing,3,1938,Private room,95.201238,1.000000,2.000000
+hong-kong-2026-06-27-listings.csv.gz,By account,1,1629,Entire home/apt,100.000000,5.000000,2.000000
+hong-kong-2026-06-27-listings.csv.gz,By account,2,4102,Private room,97.172111,28.000000,2.000000
+hong-kong-2026-06-27-listings.csv.gz,By account,3,1003,Entire home/apt,94.616152,2.000000,6.000000
+hong-kong-2026-09-20-listings.csv.gz,By listing,1,2516,Entire home/apt,99.205087,3.000000,3.000000
+hong-kong-2026-09-20-listings.csv.gz,By listing,2,2219,Private room,99.008562,29.000000,1.000000
+hong-kong-2026-09-20-listings.csv.gz,By listing,3,1879,Private room,96.114955,1.000000,2.000000
+hong-kong-2026-09-20-listings.csv.gz,By account,1,1589,Entire home/apt,98.363751,5.000000,2.000000
+hong-kong-2026-09-20-listings.csv.gz,By account,2,4067,Private room,98.254241,28.000000,2.000000
+hong-kong-2026-09-20-listings.csv.gz,By account,3,958,Entire home/apt,97.390397,2.000000,6.000000

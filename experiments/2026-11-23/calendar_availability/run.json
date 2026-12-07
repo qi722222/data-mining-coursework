@@ -1,0 +1,30 @@
+{
+  "source": "https://insideairbnb.com/get-the-data/",
+  "snapshot_filenames": [
+    "2026-06-27",
+    "2026-09-20"
+  ],
+  "fresh_listing_scrape_dates": {
+    "2026-06-27": [
+      "2026-06-28",
+      "2026-06-29",
+      "2026-07-03"
+    ],
+    "2026-09-20": [
+      "2026-09-25"
+    ]
+  },
+  "check_ins": [
+    "2026-10-01",
+    "2026-10-08",
+    "2026-10-15",
+    "2026-10-22"
+  ],
+  "nights": 29,
+  "guests": 1,
+  "room_type": "Private room",
+  "district_assignment": "Later snapshot district when present, otherwise earlier snapshot district",
+  "availability_rule": "All occupied nights marked available, and check-in-day min/max permit the stay",
+  "unobserved": "Missing listing or calendar coverage, pre-scrape stay, or previous-scrape tag in the primary sample",
+  "limitations": "Calendar availability does not identify bookings versus host blocks, and does not verify checkout eligibility or price."
+}

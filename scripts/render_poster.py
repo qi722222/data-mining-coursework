@@ -25,6 +25,10 @@ RIBBON = {1: "#87B7C0", 2: "#E7A67D", 3: "#B9ABD6"}
 FONTS = {"regular": "Helvetica", "demi": "Helvetica-Bold", "bold": "Helvetica-Bold", "heavy": "Helvetica-Bold"}
 
 
+def evidence_y(y, compact):
+    return 547 + (y - 531) * (254 / 285) if compact else y
+
+
 def install_type():
     font = Path("/System/Library/Fonts/Avenir Next.ttc")
     if font.exists():
@@ -132,13 +136,17 @@ class Poster:
         self.pdf.drawPath(path, fill=1, stroke=1, fillMode=0)
 
 
-def draw_header(p, sample, checks, has_followup=False):
+def draw_header(p, sample, checks, has_followup=False, has_sensitivity=False):
     p.rect(0, 0, WIDTH, HEIGHT, PAPER)
-    p.rect(0, 0, WIDTH, 148, NAVY)
+    p.rect(0, 0, WIDTH, 132 if has_sensitivity else 148, NAVY)
     p.rect(37, 25, 9, 2.8, ACCENT)
     p.text(51, 29.2, "AIAA3111  /  INTRODUCTION TO DATA MINING", 7.2, "demi", "#CFE1E8")
     p.text(762, 29.2, "GROUP 3", 7.9, "bold", ACCENT, "right")
     p.text(37, 81, "Beyond Room Type", 45, "heavy", WHITE)
+    if has_sensitivity:
+        p.text(39, 104, "How stay rules and host concentration shape a Hong Kong shortlist", 13.2, "demi", "#DBE8ED")
+        p.text(40, 121, "Jiaqi Li   ·   Jialin Chen   /   HKUST (Guangzhou)", 7.5, "demi", "#AFC4CF")
+        return
     p.text(39, 109.5, "How host weighting changes Hong Kong Airbnb segments", 14.2, "demi", "#DBE8ED")
     p.text(40, 133, "Jiaqi Li   ·   Jialin Chen   /   HKUST (Guangzhou)", 7.5, "demi", "#AFC4CF")
 
@@ -164,22 +172,61 @@ def draw_header(p, sample, checks, has_followup=False):
     p.text(660, 208, "10 largest accounts", 7.1, "demi", SUBTLE)
 
 
-def draw_flows(p, sample, checks, transitions, profiles, host_profiles, ablation=None):
+def draw_stay_threshold(p, scenarios):
+    p.rect(29, 144, 742, 155, WHITE, LINE, radius=5)
+    p.text(45, 170, "At 29 nights, about ten times as many listings match", 16.5, "bold")
+    p.text(46, 185, "One guest  ·  Private room with kitchen  ·  Up to HK$250 per night", 7.8, "demi", SUBTLE)
+    p.text(46, 203, "Snapshot", 7.2, "bold")
+    p.text(167, 203, "Matching listings", 7.2, "bold")
+    p.text(528, 203, "Host accounts", 7.2, "bold", INK, "right")
+    max_listings = max(int(row["listings"]) for row in scenarios.values())
+    for i, (date, label) in enumerate((("2026-06-27", "June 2026"), ("2026-09-20", "September 2026"))):
+        top = 212+i*35
+        before, after = (scenarios[date, nights] for nights in (28, 29))
+        p.text(46, top+15, label, 8.2, "bold")
+        for j, (row, tone, ink) in enumerate(((before, "#BDD1D7", SUBTLE), (after, "#E7A67D", "#91421F"))):
+            y = top+j*13
+            count = int(row["listings"])
+            length = 245*count/max_listings
+            p.text(155, y+7.7, f"{row['nights']} nights", 7.0, "demi", ink, "right")
+            p.rect(167, y, length, 9.7, tone, radius=2.4)
+            p.text(172+length, y+7.7, f"{count:,}", 8.0, "bold", ink)
+            p.text(528, y+7.7, row["accounts"], 8.0, "bold", ink, "right")
+    p.line(548, 199, 548, 278)
+    first, second = (scenarios[date, 29] for date in ("2026-06-27", "2026-09-20"))
+    account_counts = [int(row["entering_accounts"]) for row in (first, second)]
+    net = [int(scenarios[date, 29]["accounts"]) - int(scenarios[date, 28]["accounts"])
+           for date in ("2026-06-27", "2026-09-20")]
+    entering = str(account_counts[0]) if account_counts[0] == account_counts[1] else " / ".join(map(str, account_counts))
+    gain = (f"The total rose by {net[0]} accounts in both snapshots."
+            if net[0] == net[1] else f"The total rose by {net[0]} and {net[1]} accounts respectively.")
+    p.text(566, 227, f"{entering} accounts", 23.5, "heavy", "#9C4924")
+    p.para(567, 242, "supplied the new matches in each snapshot. " + gain,
+           177, 8.4, 11.5, "demi", SUBTLE)
+    p.text(46, 286, "The 28-to-29-night jump appeared at all three budgets tested: HK$200, HK$250 and HK$300.",
+           7.2, "demi", SUBTLE)
+
+
+def draw_flows(p, sample, checks, transitions, profiles, host_profiles, ablation=None, compact=False):
     sx, ex = (215, 582)
     right_order = [1, 3, 2]
     row_sizes = {c: sum(transitions[c].values()) for c in (1, 2, 3)}
     col_sizes = {c: sum(row[c] for row in transitions.values()) for c in (1, 2, 3)}
-    factor, gap = 136 / sample["listing_count"], 7.0
-    p.rect(29, 224, 742, 291, WHITE, LINE, radius=5)
-    p.text(45, 251, "Changing the weights changes the split", 17.5, "bold")
-    p.text(46, 267, "Same listings, features and number of clusters  ·  K-Means with k = 3", 7.8, "demi", SUBTLE)
-    p.text(46, 293, "Each listing counts equally", 9.4, "bold")
-    p.text(46, 306, "Weight 1 per listing", 7.2, "regular", SUBTLE)
-    p.text(600, 293, "Each account counts equally", 9.4, "bold")
-    p.text(600, 306, "Weight 1 ÷ account listings", 7.2, "regular", SUBTLE)
+    factor, gap = ((97 if compact else 136) / sample["listing_count"], 6.0 if compact else 7.0)
+    top = 311 if compact else 224
+    p.rect(29, top, 742, 224 if compact else 291, WHITE, LINE, radius=5)
+    p.text(45, top+(23 if compact else 27), "Changing the weights changes the split", 16.2 if compact else 17.5, "bold")
+    method = (f"K-Means with k = 3 on the same {sample['listing_count']:,} September listings and feature set"
+              if compact else "Same listings, features and number of clusters  ·  K-Means with k = 3")
+    p.text(46, top+(38 if compact else 43), method, 7.8, "demi", SUBTLE)
+    heading_y = top+(57 if compact else 69)
+    p.text(46, heading_y, "Each listing counts equally", 9.4, "bold")
+    p.text(46, heading_y+12, "Weight 1 per listing", 7.2, "regular", SUBTLE)
+    p.text(600, heading_y, "Each account counts equally", 9.4, "bold")
+    p.text(600, heading_y+12, "Weight 1 ÷ account listings", 7.2, "regular", SUBTLE)
 
     def positions(order, sizes):
-        y, result = 320, {}
+        y, result = top+(80 if compact else 96), {}
         for cluster in order:
             result[cluster] = y
             y += sizes[cluster] * factor + gap
@@ -224,32 +271,34 @@ def draw_flows(p, sample, checks, transitions, profiles, host_profiles, ablation
         p.text(600, mid-3, right_labels[c], 8.7, "bold")
         p.text(600, mid+10.2, detail, 7.1, "demi", SUBTLE)
 
-    p.line(45, 480, 754, 480)
+    rule_y = top+(200 if compact else 256)
+    p.line(45, rule_y, 754, rule_y)
     if ablation:
         private_counts = [int(count) for count in ablation["private_rooms_by_cluster"].split("/")]
         flow_note = (f"Dropping minimum stay puts {max(private_counts):,}/{sum(private_counts):,} private rooms "
                      "in one listing-weighted cluster.")
     else:
         flow_note = "With four account-weighted clusters, the private-room stay-length split reappears."
-    p.text(46, 496, flow_note, 7.6, "bold")
-    p.text(753, 496, f"Ribbons count listings   ·   Agreement ARI {checks['host_weight_ari']:.3f}",
+    p.text(46, rule_y+15, flow_note, 7.6, "bold")
+    p.text(753, rule_y+15, f"Ribbons count listings   ·   Agreement ARI {checks['host_weight_ari']:.3f}",
            7.0, "demi", SUBTLE, "right")
 
 
-def draw_profiles_and_prices(p, profiles, private):
-    p.rect(29, 531, 369, 285, WHITE, LINE, radius=5)
-    p.text(45, 557, "The split within private rooms", 14.4, "bold")
-    p.text(45, 571, "Cluster profiles with each listing weighted equally", 7.2, "demi", SUBTLE)
+def draw_profiles_and_prices(p, profiles, private, compact=False):
+    y = lambda value: evidence_y(value, compact)
+    p.rect(29, y(531), 369, y(816)-y(531), WHITE, LINE, radius=5)
+    p.text(45, y(557), "The split within private rooms", 14.4, "bold")
+    p.text(45, y(571), "Cluster profiles with each listing weighted equally", 7.2, "demi", SUBTLE)
     columns = [("Min. stay", "Min. nights (median)"), ("Kitchen", "Kitchen (%)"),
                ("Washer", "Washer (%)"), ("Self check-in", "Self check-in (%)")]
     centers = [205, 253, 301, 349]
     for x, (heading, _) in zip(centers, columns):
-        p.text(x, 590, heading, 6.7, "demi", SUBTLE, "center")
+        p.text(x, y(590), heading, 6.7, "demi", SUBTLE, "center")
     for i, c in enumerate((1, 2, 3)):
-        y = 597+i*20
+        row_y = 597+i*20
         hue, record = CLUSTER[c], profiles[c]
-        p.dot(49, y+9, 3.1, hue)
-        p.text(57, y+12, f"C{c}   " + ("Entire homes" if c == 1 else "Private rooms"), 7.7, "bold", hue)
+        p.dot(49, y(row_y+9), 3.1, hue)
+        p.text(57, y(row_y+12), f"C{c}   " + ("Entire homes" if c == 1 else "Private rooms"), 7.7, "bold", hue)
         for x, (_, field) in zip(centers, columns):
             value = float(record[field])
             if field.endswith("(%)"):
@@ -258,29 +307,29 @@ def draw_profiles_and_prices(p, profiles, private):
             else:
                 fill = "#EDF1F2"
                 display = f"{value:g} night" + ("" if value == 1 else "s")
-            p.rect(x-22.7, y, 45.4, 17.5, fill, radius=2.5)
-            p.text(x, y+11.7, display, 7.8, "bold", INK, "center")
-    p.text(45, 668, "Minimum stay is a median. Amenities are shares of listings.", 6.5, "regular", SUBTLE)
-    p.line(45, 679, 383, 679)
-    p.text(45, 695, "Nightly prices within private rooms", 11.8, "bold")
-    p.text(45, 707, "Observed HKD per night  ·  Median and middle 50%", 6.9, "demi", SUBTLE)
+            p.rect(x-22.7, y(row_y), 45.4, y(row_y+17.5)-y(row_y), fill, radius=2.5)
+            p.text(x, y(row_y+11.7), display, 7.8, "bold", INK, "center")
+    p.text(45, y(668), "Minimum stay is a median. Amenities are shares of listings.", 6.5, "regular", SUBTLE)
+    p.line(45, y(679), 383, y(679))
+    p.text(45, y(695), "Nightly prices within private rooms", 11.8, "bold")
+    p.text(45, y(707), "Observed HKD per night  ·  Median and middle 50%", 6.9, "demi", SUBTLE)
 
     x_min, x_max, max_price = 78, 294, 900
     project = lambda price: x_min + float(price) * (x_max-x_min) / max_price
     for tick in (0, 300, 600, 900):
         x = project(tick)
-        p.line(x, 717, x, 771, "#E5E9EB")
-        p.text(x, 784, tick, 6.5, "demi", SUBTLE, "center")
+        p.line(x, y(717), x, y(771), "#E5E9EB")
+        p.text(x, y(784), tick, 6.5, "demi", SUBTLE, "center")
     for i, c in enumerate((2, 3)):
-        values, y, hue = private[c], 733+i*29, CLUSTER[c]
+        values, row_y, hue = private[c], 733+i*29, CLUSTER[c]
         first, middle, last = [project(values[field]) for field in ("q25_hkd", "median_hkd", "q75_hkd")]
-        p.text(47, y+2.5, f"C{c}", 8.2, "bold", hue)
-        p.line(first, y, last, y, RIBBON[c], 4)
-        p.dot(middle, y, 2.8, hue, WHITE)
-        p.text(middle, y-7.4, f"{float(values['median_hkd']):.0f}", 8.6, "bold", hue, "center")
-        p.text(382, y+2.5, f"{int(values['priced']):,} / {int(values['listings']):,}", 7.0, "demi", SUBTLE, "right")
-    p.text(382, 721, "With price / total", 6.25, "demi", SUBTLE, "right")
-    p.text(45, 803, "Each dot shows the median of listings with a recorded price.", 6.45, "regular", SUBTLE)
+        p.text(47, y(row_y+2.5), f"C{c}", 8.2, "bold", hue)
+        p.line(first, y(row_y), last, y(row_y), RIBBON[c], 4)
+        p.dot(middle, y(row_y), 2.8, hue, WHITE)
+        p.text(middle, y(row_y-7.4), f"{float(values['median_hkd']):.0f}", 8.6, "bold", hue, "center")
+        p.text(382, y(row_y+2.5), f"{int(values['priced']):,} / {int(values['listings']):,}", 7.0, "demi", SUBTLE, "right")
+    p.text(382, y(721), "With price / total", 6.25, "demi", SUBTLE, "right")
+    p.text(45, y(803), "Each dot shows the median of listings with a recorded price.", 6.45, "regular", SUBTLE)
 
 
 def district_map_geometry():
@@ -353,16 +402,17 @@ def draw_map(p, districts):
            326, 6.35, 8.1, ink=SUBTLE)
 
 
-def draw_paired_map(p, districts, min_listings):
-    p.rect(414, 531, 357, 285, WHITE, LINE, radius=5)
-    p.text(430, 555, "Does C2 still stand out?", 13.8, "bold")
-    p.para(430, 571, "Same C2 listings in both maps. Color shows the gap from the share expected "
-           "for each district's room-type mix.", 324, 7.1, 9.4, "demi", SUBTLE)
+def draw_paired_map(p, districts, min_listings, compact=False):
+    y = lambda value: evidence_y(value, compact)
+    p.rect(414, y(531), 357, y(816)-y(531), WHITE, LINE, radius=5)
+    p.text(430, y(555), "Does C2 still stand out?", 13.8, "bold")
+    p.para(430, y(571), "Same C2 listings in both maps. Color shows the gap from the share expected "
+           "for each district's room-type mix.", 324, 7.1, 9.0, "demi", SUBTLE)
     shapes, projection = district_map_geometry()
     for mode, center, heading in (("listing", 508, "Listings count equally"),
                                   ("account", 677, "Accounts count equally")):
-        p.text(center, 601, heading, 7.5, "bold", INK, "center")
-        project = projection(center, 607, 152, 99)
+        p.text(center, y(601), heading, 7.5, "bold", INK, "center")
+        project = projection(center, y(607), 152, y(706)-y(607))
         for name, polygons in shapes.items():
             row = districts[name]
             shade = (map_color(float(row[f"{mode}_excess_pp"]))
@@ -371,25 +421,25 @@ def draw_paired_map(p, districts, min_listings):
                 p.polygon(rings, project, shade)
 
     for i in range(64):
-        p.rect(434+i*3.48, 710, 3.54, 6.2, map_color((i/63)*70-35))
+        p.rect(434+i*3.48, y(710), 3.54, 6.2, map_color((i/63)*70-35))
     for x, label in ((434, "−35 pp"), (545, "0"), (657, "+35 pp")):
-        p.text(x, 724, label, 6.2, "demi", SUBTLE, "center")
-    p.rect(671, 710, 7.4, 6.2, MAP_MASK, radius=1)
-    p.text(683, 716, f"Under {min_listings} listings", 6.2, "demi", SUBTLE)
+        p.text(x, y(724), label, 6.2, "demi", SUBTLE, "center")
+    p.rect(671, y(710), 7.4, 6.2, MAP_MASK, radius=1)
+    p.text(683, y(716), f"Under {min_listings} listings", 6.2, "demi", SUBTLE)
 
-    p.line(430, 734, 755, 734)
-    p.text(430, 746, "District", 7.0, "bold")
-    p.text(589, 746, "Listings", 7.0, "bold", INK, "right")
-    p.text(654, 746, "Accounts", 7.0, "bold", INK, "right")
-    p.text(754, 746, "Account 95% CI", 7.0, "bold", INK, "right")
-    for y, district in ((761, "Wan Chai"), (777, "Yau Tsim Mong")):
+    p.line(430, y(734), 755, y(734))
+    p.text(430, y(746), "District", 7.0, "bold")
+    p.text(589, y(746), "Listings", 7.0, "bold", INK, "right")
+    p.text(654, y(746), "Accounts", 7.0, "bold", INK, "right")
+    p.text(754, y(746), "Account 95% CI", 7.0, "bold", INK, "right")
+    for row_y, district in ((761, "Wan Chai"), (777, "Yau Tsim Mong")):
         row = districts[district]
-        p.text(430, y, district, 7.5, "demi")
-        p.text(589, y, f"{float(row['listing_excess_pp']):+.1f}", 7.5, "demi", INK, "right")
-        p.text(654, y, f"{float(row['account_excess_pp']):+.1f}", 7.5, "bold", INK, "right")
+        p.text(430, y(row_y), district, 7.5, "demi")
+        p.text(589, y(row_y), f"{float(row['listing_excess_pp']):+.1f}", 7.5, "demi", INK, "right")
+        p.text(654, y(row_y), f"{float(row['account_excess_pp']):+.1f}", 7.5, "bold", INK, "right")
         low, high = float(row["account_ci_low_pp"]), float(row["account_ci_high_pp"])
-        p.text(754, y, f"[{low:+.1f}, {high:+.1f}]", 7.2, "demi", SUBTLE, "right")
-    p.para(430, 797, "Gaps are in percentage points. Intervals resample host accounts with C2 membership fixed.",
+        p.text(754, y(row_y), f"[{low:+.1f}, {high:+.1f}]", 7.2, "demi", SUBTLE, "right")
+    p.para(430, y(797), "Gaps are in percentage points. Intervals resample host accounts with C2 membership fixed.",
            325, 6.45, 8.1, ink=SUBTLE)
 
 
@@ -427,9 +477,41 @@ def draw_validation(p, report, sample, checks, example=None):
         p.text(x, 868, title, 9.2, "bold")
         p.para(x, 883, body, 224, 7.2, 9.4, ink=SUBTLE)
 
-    p.rect(0, 942, WIDTH, 58, NAVY)
     conclusion = ("Use stay rules to filter, then check how many accounts are behind the listings."
                   if example else "Weighting by account changes which market segments are most visible.")
+    draw_footer(p, conclusion)
+
+
+def draw_demo_route(p, scenarios, report, checks):
+    before, after = (scenarios["2026-09-20", nights] for nights in (28, 29))
+    listing_first = after["top3_listings"].split(" | ")[0]
+    account_first = after["top3_accounts"].split(" | ")[0]
+    p.rect(29, 813, 742, 119, "#EDF5F1", "#D3E4DC", radius=5)
+    p.text(45, 837, "Try the same search in Hong Kong Stay Finder", 15.3, "bold")
+    p.text(754, 836, "OFFLINE WEB DEMO", 6.9, "bold", "#2B6864", "right")
+    p.line(46, 845, 753, 845, "#C9DED7")
+    p.text(46, 860, "Change 28 nights to 29", 9.5, "bold")
+    p.para(46, 874, f"Keep the filters above. The September shortlist goes from {before['listings']} to "
+           f"{after['listings']} matches.", 225, 7.4, 10, ink=SUBTLE)
+    p.text(284, 860, "Switch to Host accounts", 9.5, "bold")
+    p.para(284, 874, f"At 29 nights, {listing_first} leads by listings. "
+           f"{account_first} leads by distinct accounts.", 220, 7.4, 10, ink=SUBTLE)
+    p.text(518, 860, "Read the results as a shortlist", 9.5, "bold")
+    p.para(518, 874, "The demo ranks districts using historical asking prices and published stay limits. "
+           "Check final prices and availability when booking.", 229, 7.1, 9.5, ink=SUBTLE)
+    p.line(46, 900, 753, 900, "#C9DED7")
+    p.text(46, 912, "K-Means features: room type, capacity, bedrooms, minimum stay and eight amenities.",
+           6.7, "demi", SUBTLE)
+    p.text(754, 912, f"Silhouette  ·  k = 2: {report['model'][2]:.3f}   k = 3: {report['model'][3]:.3f}",
+           6.7, "demi", SUBTLE, "right")
+    p.text(46, 924, f"June and September share {checks['cross_quarter']['shared_listing_ids']:,} listing IDs.",
+           6.7, "demi", SUBTLE)
+    p.text(754, 924, "Demo file  ·  demo/dist/index.html", 6.7, "demi", SUBTLE, "right")
+    draw_footer(p, "Use stay rules to filter, then check how many accounts are behind the listings.")
+
+
+def draw_footer(p, conclusion):
+    p.rect(0, 942, WIDTH, 58, NAVY)
     p.text(37, 966, conclusion, 10.0, "bold", WHITE)
     p.text(37, 985, "Data & boundaries  ·  Inside Airbnb, Hong Kong  ·  June and September 2026  ·  CC BY 4.0", 6.8,
            "demi", "#C3D6DF")
@@ -437,7 +519,7 @@ def draw_validation(p, report, sample, checks, example=None):
     p.pdf.linkURL("https://insideairbnb.com/get-the-data/", (641, HEIGHT-989, 765, HEIGHT-978), relative=1)
 
 
-def render(output, preview, followups=None):
+def render(output, preview, followups=None, sensitivity=None):
     sample = json.loads((RESULTS / "run.json").read_text())
     checks = json.loads((CHECKS / "checks.json").read_text())
     all_profiles = read_csv(RESULTS / "cluster_profiles_all_k.csv")
@@ -457,6 +539,7 @@ def render(output, preview, followups=None):
               "ward": float(ward["ari_vs_reference_k3"])}
     ablation = None
     example = None
+    scenarios = None
     if followups:
         followup_run = json.loads((followups / "followup_run.json").read_text())
         if followup_run["listing_sha256"] != sample["source_sha256"]:
@@ -465,18 +548,33 @@ def render(output, preview, followups=None):
                         and row["fit_weighting"] == "listing" and row["features"] == "without_minimum_nights")
         districts = {row["district"]: row for row in read_csv(followups / "fixed_c2_district_weights.csv")}
         example = {row["district"]: row for row in read_csv(followups / "shortlist_example.csv")}
+    if sensitivity:
+        if not followups:
+            raise ValueError("The sensitivity poster uses the ablation and maps supplied by --followups.")
+        provenance = json.loads((sensitivity / "run.json").read_text())["snapshots"]
+        if (provenance["2026-09-20"]["sha256"] != sample["source_sha256"] or
+                provenance["2026-06-27"]["sha256"] != checks["cross_quarter"]["june_sha256"]):
+            raise ValueError("Sensitivity and clustering evidence must refer to the same input snapshots.")
+        scenarios = {(row["snapshot"], int(row["nights"])): row for row in read_csv(sensitivity / "scenarios.csv")
+                     if row["budget_hkd_night"] == "250" and row["nights"] in ("28", "29")}
 
     install_type()
     output.parent.mkdir(parents=True, exist_ok=True)
     p = Poster(output)
-    draw_header(p, sample, checks, has_followup=bool(followups))
-    draw_flows(p, sample, checks, transitions, profiles, host_profiles, ablation)
-    draw_profiles_and_prices(p, profiles, private)
+    compact = bool(scenarios)
+    draw_header(p, sample, checks, has_followup=bool(followups), has_sensitivity=compact)
+    if compact:
+        draw_stay_threshold(p, scenarios)
+    draw_flows(p, sample, checks, transitions, profiles, host_profiles, ablation, compact=compact)
+    draw_profiles_and_prices(p, profiles, private, compact=compact)
     if followups:
-        draw_paired_map(p, districts, followup_run["map_min_listings"])
+        draw_paired_map(p, districts, followup_run["map_min_listings"], compact=compact)
     else:
         draw_map(p, districts)
-    draw_validation(p, report, sample, checks, example=example)
+    if compact:
+        draw_demo_route(p, scenarios, report, checks)
+    else:
+        draw_validation(p, report, sample, checks, example=example)
     p.pdf.showPage()
     p.pdf.save()
     if preview:
@@ -491,5 +589,6 @@ if __name__ == "__main__":
     parser.add_argument("--pdf", type=Path, default=ROOT / "poster/Group3_Poster_Draft.pdf")
     parser.add_argument("--preview", type=Path, default=ROOT / "poster/Group3_Poster_Preview.png")
     parser.add_argument("--followups", type=Path, help="Use the stay ablation and paired C2 maps from this output folder.")
+    parser.add_argument("--sensitivity", type=Path, help="Add the stay-length comparison and linked demo walkthrough.")
     args = parser.parse_args()
-    render(args.pdf, args.preview, args.followups)
+    render(args.pdf, args.preview, args.followups, args.sensitivity)

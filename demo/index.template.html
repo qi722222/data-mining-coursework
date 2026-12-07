@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123d42">
+  <title>Hong Kong Stay Finder</title>
+  <style>/* CSS */</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="page masthead-inner">
+      <div>
+        <p class="brand">Hong Kong Stay Finder</p>
+        <h1>Where would you stay for 45 nights?</h1>
+        <p class="intro">Shortlist districts for a study visit or internship in Hong Kong.</p>
+      </div>
+      <div class="edition"><b>September 2026 snapshot</b><span>AIAA3111 · Group 3</span></div>
+    </div>
+  </header>
+
+  <main class="page dashboard">
+    <aside class="panel filters">
+      <h2>Your stay</h2>
+      <form id="stay-form">
+        <div class="field">
+          <label for="nights">Stay length</label>
+          <div class="input-frame"><input type="number" min="1" step="1" value="45" id="nights" required><span>nights</span></div>
+        </div>
+        <div class="field">
+          <label for="budget">Budget per night</label>
+          <div class="input-frame"><span>HK$</span><input type="number" min="0.01" step="0.01" value="250" id="budget" required></div>
+        </div>
+        <div class="field-row">
+          <div class="field">
+            <label for="guests">Guests</label>
+            <div class="input-frame"><input type="number" min="1" step="1" value="1" id="guests" required></div>
+          </div>
+          <div class="field">
+            <label for="room">Room type</label>
+            <select id="room"><option value="-1">Any room type</option></select>
+          </div>
+        </div>
+        <fieldset>
+          <legend>Required amenities</legend>
+          <div id="amenities" class="amenities"></div>
+        </fieldset>
+        <p id="input-error" role="status" class="form-error" hidden>Enter a valid number of nights, nightly budget and guests.</p>
+        <button type="button" class="reset" id="reset">Reset to poster example</button>
+      </form>
+    </aside>
+
+    <section class="panel map-panel" aria-labelledby="map-title">
+      <div class="panel-heading">
+        <div>
+          <h2 id="map-title">Explore the districts</h2>
+          <p>Choose a district on the map or in the ranking.</p>
+        </div>
+        <span class="place">Hong Kong</span>
+      </div>
+      <div class="map-area" id="map-area">
+        <canvas id="district-map" aria-label="Choropleth of matching Hong Kong districts. The district ranking offers keyboard selection."></canvas>
+        <div id="map-tooltip" class="tooltip" hidden></div>
+      </div>
+      <div class="map-key">
+        <span id="map-label">Matching listings</span>
+        <span class="scale-min">0</span><div class="ramp" aria-hidden="true"></div><span id="scale-max">0</span>
+        <span class="selected-key">Selected district</span>
+      </div>
+      <section id="district-detail" class="district-detail" aria-label="Selected district"></section>
+    </section>
+
+    <aside class="panel rankings" aria-labelledby="ranking-title">
+      <h2 id="ranking-title">Compare districts</h2>
+      <div class="totals" aria-live="polite">
+        <div><strong id="total-listings">–</strong><span>matching listings</span></div>
+        <div><strong id="total-accounts">–</strong><span>host accounts</span></div>
+      </div>
+      <div class="sort-switch" aria-label="Rank districts by">
+        <button type="button" data-sort="listings" aria-pressed="true">Listings</button>
+        <button type="button" data-sort="accounts" aria-pressed="false">Host accounts</button>
+      </div>
+      <div class="rank-label"><span>District</span><span id="rank-metric">Listings</span></div>
+      <div id="district-list" class="district-list" aria-label="District ranking"></div>
+      <p id="rank-note" class="rank-note"></p>
+    </aside>
+  </main>
+
+  <footer class="page footer">
+    <p>Historical asking prices and advertised stay rules. Confirm availability, fees and final prices when booking.</p>
+    <p><a href="https://insideairbnb.com/get-the-data/">Inside Airbnb</a> · <span id="records-note"></span></p>
+  </footer>
+
+  <script id="snapshot" type="application/json">/* SNAPSHOT */</script>
+  <script>/* FILTERS */</script>
+  <script>/* APP */</script>
+</body>
+</html>

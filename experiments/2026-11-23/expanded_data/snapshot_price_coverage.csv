@@ -1,0 +1,5 @@
+snapshot,listing_rows,positive_listing_prices,dated_quote_columns_present,valid_dated_quotes,calendar_has_price,listing_download
+2025-12-27,6630,0,False,0,False,https://data.insideairbnb.com/china/hk/hong-kong/2025-12-27/data/listings.csv.gz
+2026-03-29,2115,0,True,0,False,https://data.insideairbnb.com/china/hk/hong-kong/2026-03-29/data/listings.csv.gz
+2026-06-27,6734,6046,True,6046,False,https://data.insideairbnb.com/china/hk/hong-kong/2026-06-27/data/listings.csv.gz
+2026-09-20,6614,5603,True,5603,False,https://data.insideairbnb.com/china/hk/hong-kong/2026-09-20/data/listings.csv.gz

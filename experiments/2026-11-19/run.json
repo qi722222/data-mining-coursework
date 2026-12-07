@@ -1,0 +1,69 @@
+{
+  "source_sha256": "42513d2d330ac57df5682ac8b8c5fb90c098d8c7ad7b78e50bdc029704d1be04",
+  "listing_count": 6614,
+  "priced_count": 5603,
+  "scrape_dates": {
+    "2026-09-25": 6614
+  },
+  "seed": 3111,
+  "k_values": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "n_init": 20,
+  "blocks": [
+    "numeric",
+    "room",
+    "amenities"
+  ],
+  "numeric_features": [
+    "accommodates",
+    "bedrooms",
+    "minimum_nights"
+  ],
+  "amenity_tokens": {
+    "Kitchen": [
+      "kitchen"
+    ],
+    "Washer": [
+      "washer"
+    ],
+    "Elevator": [
+      "elevator"
+    ],
+    "Workspace": [
+      "dedicated workspace"
+    ],
+    "Refrigerator": [
+      "refrigerator"
+    ],
+    "TV": [
+      "tv"
+    ],
+    "Dryer": [
+      "dryer"
+    ],
+    "Self check-in": [
+      "self check-in",
+      "lockbox",
+      "keypad",
+      "smart lock"
+    ]
+  },
+  "silhouette_sample_n": 3000,
+  "resamples": 20,
+  "selection": "Max silhouette among median paired ARI >= .65 and minimum cluster >= 1%; all k if empty.",
+  "selected_k": 2,
+  "finer_k": 3,
+  "library_versions": {
+    "scikit-learn": "1.8.0",
+    "numpy": "2.5.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8"
+  }
+}

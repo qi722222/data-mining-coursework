@@ -1,0 +1,40 @@
+{
+  "snapshots": {
+    "2026-06-27": {
+      "listing_rows": 6734,
+      "valid_quotes": 6046,
+      "listings_sha256": "026d98c09fdb5e7b73b42c7413f359621b6fc87c9163a0dd8fcf8cd1dd9588e1",
+      "calendar_columns": [
+        "listing_id",
+        "date",
+        "available",
+        "minimum_nights",
+        "maximum_nights"
+      ]
+    },
+    "2026-09-20": {
+      "listing_rows": 6614,
+      "valid_quotes": 5603,
+      "listings_sha256": "42513d2d330ac57df5682ac8b8c5fb90c098d8c7ad7b78e50bdc029704d1be04",
+      "calendar_columns": [
+        "listing_id",
+        "date",
+        "available",
+        "minimum_nights",
+        "maximum_nights"
+      ]
+    }
+  },
+  "quote_pair_keys": [
+    "id",
+    "host_id",
+    "neighbourhood_cleansed",
+    "room_type",
+    "price_quote_checkin_date",
+    "price_quote_checkout_date"
+  ],
+  "profile_lead_days": [
+    0,
+    7
+  ]
+}

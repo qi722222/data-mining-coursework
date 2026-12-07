@@ -1,0 +1,9 @@
+property_scope,guest_gender_label,host_gender_label,observed_pair_pct,rewired_low_pct,rewired_high_pct,source,rewired_midpoint_pct,observed_host_pct_within_guest_label,rewired_midpoint_host_pct_within_guest_label,observed_minus_rewired_midpoint_pp
+Entire property,F,F,33.790,33.240,33.330,https://doi.org/10.1140/epjds/s13688-019-0189-5,33.285,58.410,57.542,0.868
+Entire property,F,M,24.060,24.510,24.610,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.560,41.590,42.458,-0.868
+Entire property,M,F,23.720,24.160,24.270,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.215,56.262,57.443,-1.181
+Entire property,M,M,18.440,17.890,17.990,https://doi.org/10.1140/epjds/s13688-019-0189-5,17.940,43.738,42.557,1.181
+Shared property,F,F,33.890,33.250,33.370,https://doi.org/10.1140/epjds/s13688-019-0189-5,33.310,59.114,58.107,1.007
+Shared property,F,M,23.440,23.960,24.070,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.015,40.886,41.893,-1.007
+Shared property,M,F,24.280,24.790,24.910,https://doi.org/10.1140/epjds/s13688-019-0189-5,24.850,56.888,58.231,-1.342
+Shared property,M,M,18.400,17.770,17.880,https://doi.org/10.1140/epjds/s13688-019-0189-5,17.825,43.112,41.769,1.342

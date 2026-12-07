@@ -1,0 +1,9 @@
+source,weighting,room_type,one_center_error,two_center_error,error_reduction
+hong-kong-2026-06-27-listings.csv.gz,By listing,Private room,0.482764,0.345850,0.136914
+hong-kong-2026-06-27-listings.csv.gz,By listing,Entire home/apt,0.410557,0.290705,0.119852
+hong-kong-2026-06-27-listings.csv.gz,By account,Private room,0.274308,0.230687,0.043620
+hong-kong-2026-06-27-listings.csv.gz,By account,Entire home/apt,0.650401,0.473668,0.176733
+hong-kong-2026-09-20-listings.csv.gz,By listing,Private room,0.480913,0.344370,0.136542
+hong-kong-2026-09-20-listings.csv.gz,By listing,Entire home/apt,0.433473,0.317025,0.116448
+hong-kong-2026-09-20-listings.csv.gz,By account,Private room,0.263701,0.222126,0.041575
+hong-kong-2026-09-20-listings.csv.gz,By account,Entire home/apt,0.644214,0.499086,0.145128

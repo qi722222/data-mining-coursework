@@ -1,0 +1,49 @@
+model,priced_n,mae_hkd,mae_log1p,subset,aggregation,fold
+Room type + district,5603,508.7288511337345,0.5904405333592762,All room types,Pooled,
+Room type + district + cluster,5603,460.33805822008065,0.4644879372738337,All room types,Pooled,
+Room type + district + minimum nights,5603,452.1607360290381,0.46174061873324357,All room types,Pooled,
+Room type + district + minimum nights + cluster,5603,443.8227959876376,0.44458769755141714,All room types,Pooled,
+Room type + district,1108,679.7361087334222,0.5567725284713438,All room types,By fold,1.0
+Room type + district,1148,396.83285939016565,0.6285379357299492,All room types,By fold,2.0
+Room type + district,1096,464.8043333885213,0.5598274062462034,All room types,By fold,3.0
+Room type + district,1111,475.873664992838,0.6131665706932243,All room types,By fold,4.0
+Room type + district,1140,529.4516058288689,0.5920823678612127,All room types,By fold,5.0
+Room type + district + cluster,1108,637.6086558838537,0.4398319078459787,All room types,By fold,1.0
+Room type + district + cluster,1148,335.0307279187185,0.4819257549816407,All room types,By fold,2.0
+Room type + district + cluster,1096,435.88306024511115,0.4592492073394917,All room types,By fold,3.0
+Room type + district + cluster,1111,430.1582324843484,0.49496775274083094,All room types,By fold,4.0
+Room type + district + cluster,1140,467.1533715073335,0.4462237608718214,All room types,By fold,5.0
+Room type + district + minimum nights,1108,637.9101447914277,0.4498282897093168,All room types,By fold,1.0
+Room type + district + minimum nights,1148,324.34748534978513,0.48121980402902975,All room types,By fold,2.0
+Room type + district + minimum nights,1096,409.108228726427,0.42721188593111864,All room types,By fold,3.0
+Room type + district + minimum nights,1111,430.73903329182946,0.5008354195686996,All room types,By fold,4.0
+Room type + district + minimum nights,1140,462.6031277972441,0.4487984461559505,All room types,By fold,5.0
+Room type + district + minimum nights + cluster,1108,628.9451498111409,0.4302028592839489,All room types,By fold,1.0
+Room type + district + minimum nights + cluster,1148,317.11076491377133,0.46285505840467633,All room types,By fold,2.0
+Room type + district + minimum nights + cluster,1096,412.8499109241014,0.42961240580069615,All room types,By fold,3.0
+Room type + district + minimum nights + cluster,1111,415.4446381118758,0.47473063007393257,All room types,By fold,4.0
+Room type + district + minimum nights + cluster,1140,448.93179516830753,0.42519435743482814,All room types,By fold,5.0
+Room type + district,3529,309.2804717181598,0.5911073180201072,Private room,Pooled,
+Room type + district + cluster,3529,245.00111485635958,0.4038022701569537,Private room,Pooled,
+Room type + district + minimum nights,3529,247.29606417088334,0.41794562285569925,Private room,Pooled,
+Room type + district + minimum nights + cluster,3529,242.6565124457354,0.39783292347697746,Private room,Pooled,
+Room type + district,788,260.6230004190823,0.5348534810847342,Private room,By fold,1.0
+Room type + district,789,263.4674232238893,0.6231410083901321,Private room,By fold,2.0
+Room type + district,711,293.9583479901022,0.5509655770962624,Private room,By fold,3.0
+Room type + district,608,353.4011124935819,0.6388729270788662,Private room,By fold,4.0
+Room type + district,633,401.78799624398096,0.6204165270126075,Private room,By fold,5.0
+Room type + district + cluster,788,211.4232425415521,0.3828200579480845,Private room,By fold,1.0
+Room type + district + cluster,789,192.81139771536007,0.42831205919990717,Private room,By fold,2.0
+Room type + district + cluster,711,240.1847789653344,0.3816220644668025,Private room,By fold,3.0
+Room type + district + cluster,608,289.0832570239006,0.4437228274647397,Private room,By fold,4.0
+Room type + district + cluster,633,314.9213717109739,0.385941586220559,Private room,By fold,5.0
+Room type + district + minimum nights,788,213.15583244099588,0.39523894346688526,Private room,By fold,1.0
+Room type + district + minimum nights,789,197.3749030485129,0.4537441532660694,Private room,By fold,2.0
+Room type + district + minimum nights,711,237.2962100111525,0.3817445597793603,Private room,By fold,3.0
+Room type + district + minimum nights,608,291.05056408327806,0.4576636725909785,Private room,By fold,4.0
+Room type + district + minimum nights,633,321.2256993834176,0.40410392376064486,Private room,By fold,5.0
+Room type + district + minimum nights + cluster,788,210.04877871197797,0.37885180593142737,Private room,By fold,1.0
+Room type + district + minimum nights + cluster,789,192.9635528888162,0.428675411031655,Private room,By fold,2.0
+Room type + district + minimum nights + cluster,711,236.09246222185334,0.3689323548314741,Private room,By fold,3.0
+Room type + district + minimum nights + cluster,608,285.9836387476746,0.43645329502016084,Private room,By fold,4.0
+Room type + district + minimum nights + cluster,633,310.9452741996235,0.3783850820140237,Private room,By fold,5.0

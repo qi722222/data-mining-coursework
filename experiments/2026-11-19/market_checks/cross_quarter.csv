@@ -1,0 +1,6 @@
+subset,listings,ari_frozen_vs_september_refit,aligned_agreement_pct
+all September,6614,0.979822889149353,99.27426670698519
+ID in both snapshots,6155,0.9805713647206621,99.30138099106418
+ID absent in June,459,0.9710967347745639,98.91067538126362
+host absent in June,237,1.0,100.0
+ID and host absent in June,237,1.0,100.0
