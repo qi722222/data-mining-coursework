@@ -92,7 +92,15 @@ python demo/mtr_access.py --entrances data/hong-kong-igeocom-2026-11-23.zip \
   --output "$out/mtr_access"
 ```
 
-For calendar comparisons and the optional review audit, collect the extra inputs in [DATA_SOURCES.md](DATA_SOURCES.md). The quote-timing command uses June and September for exact-date quote matching and all four releases for the price-coverage audit.
+Download the additional listings snapshots in [DATA_SOURCES.md](DATA_SOURCES.md) to reproduce the four-release weighting tables archived in [`weighting_history/`](experiments/2026-11-23/weighting_history).
+
+```sh
+python scripts/weighting_diagnostics.py --listings \
+  data/hong-kong-2025-12-27-listings.csv.gz data/hong-kong-2026-03-29-listings.csv.gz \
+  "$june" "$sept" --output "$out/weighting_history"
+```
+
+For calendar comparisons and the optional review audit, collect the extra inputs in [DATA_SOURCES.md](DATA_SOURCES.md). The quote-timing command uses June and September for exact-date quote matching and all four releases for the price-coverage audit. The [Airbnb quote pilot log](experiments/2026-11-23/airbnb_quote_pilot/quote_log.csv) is a template for manual data collection. All 36 planned observations are pending, and the quote fields are blank.
 
 ```sh
 python scripts/quote_timing.py --output "$out/quote_timing" \
